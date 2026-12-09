@@ -1,0 +1,2748 @@
+Material,Category,Key,Disputed
+Actinium,Conductor,actinium,False
+Admiralty Brass,Conductor,admiralty brass,False
+Alnico,Conductor,alnico,False
+Alumel,Conductor,alumel,False
+Aluminium,Conductor,aluminium,False
+Aluminium 1050,Conductor,aluminium 1050,False
+Aluminium 1060,Conductor,aluminium 1060,False
+Aluminium 1070,Conductor,aluminium 1070,False
+Aluminium 1100,Conductor,aluminium 1100,False
+Aluminium 1350,Conductor,aluminium 1350,False
+Aluminium 2011,Conductor,aluminium 2011,False
+Aluminium 2017,Conductor,aluminium 2017,False
+Aluminium 2024,Conductor,aluminium 2024,False
+Aluminium 3003,Conductor,aluminium 3003,False
+Aluminium 5052,Conductor,aluminium 5052,False
+Aluminium 5083,Conductor,aluminium 5083,False
+Aluminium 5086,Conductor,aluminium 5086,False
+Aluminium 5456,Conductor,aluminium 5456,False
+Aluminium 6060,Conductor,aluminium 6060,False
+Aluminium 6061,Conductor,aluminium 6061,False
+Aluminium 6063,Conductor,aluminium 6063,False
+Aluminium 6082,Conductor,aluminium 6082,False
+Aluminium 7050,Conductor,aluminium 7050,False
+Aluminium 7075,Conductor,aluminium 7075,False
+Aluminium 7175,Conductor,aluminium 7175,False
+Aluminium 7475,Conductor,aluminium 7475,False
+Aluminium 8006,Conductor,aluminium 8006,False
+Aluminium 8011,Conductor,aluminium 8011,False
+Aluminium Brass,Conductor,aluminium brass,False
+Aluminium Bronze,Conductor,aluminium bronze,False
+Aluminium Bronze C63000,Conductor,aluminium bronze c63000,False
+Aluminium Bronze C95400,Conductor,aluminium bronze c95400,False
+Aluminium Cerium Alloy,Conductor,aluminium cerium alloy,False
+Aluminium Chromium Alloy,Conductor,aluminium chromium alloy,False
+Aluminium Copper Alloy,Conductor,aluminium copper alloy,False
+Aluminium Copper Lithium,Conductor,aluminium copper lithium,False
+Aluminium Copper Magnesium,Conductor,aluminium copper magnesium,False
+Aluminium Copper Magnesium Alloy,Conductor,aluminium copper magnesium alloy,False
+Aluminium Erbium Alloy,Conductor,aluminium erbium alloy,False
+Aluminium Foil,Conductor,aluminium foil,False
+Aluminium Iron Alloy,Conductor,aluminium iron alloy,False
+Aluminium Lithium,Conductor,aluminium lithium,False
+Aluminium Lithium Alloy,Conductor,aluminium lithium alloy,False
+Aluminium Lithium Copper Alloy,Conductor,aluminium lithium copper alloy,False
+Aluminium Magnesium Alloy,Conductor,aluminium magnesium alloy,False
+Aluminium Magnesium Manganese,Conductor,aluminium magnesium manganese,False
+Aluminium Magnesium Silicon,Conductor,aluminium magnesium silicon,False
+Aluminium Magnesium Silicon Alloy,Conductor,aluminium magnesium silicon alloy,False
+Aluminium Manganese Alloy,Conductor,aluminium manganese alloy,False
+Aluminium Mesh,Conductor,aluminium mesh,False
+Aluminium Molybdenum Alloy,Conductor,aluminium molybdenum alloy,False
+Aluminium Nanowires,Conductor,aluminium nanowires,False
+Aluminium Nickel Alloy,Conductor,aluminium nickel alloy,False
+Aluminium Niobium Alloy,Conductor,aluminium niobium alloy,False
+Aluminium Powder,Conductor,aluminium powder,False
+Aluminium Scandium,Conductor,aluminium scandium,False
+Aluminium Scandium Alloy,Conductor,aluminium scandium alloy,False
+Aluminium Sheet,Conductor,aluminium sheet,False
+Aluminium Silicon Alloy,Conductor,aluminium silicon alloy,False
+Aluminium Silicon Copper Alloy,Conductor,aluminium silicon copper alloy,False
+Aluminium Silicon Magnesium,Conductor,aluminium silicon magnesium,False
+Aluminium Silicon Magnesium Alloy,Conductor,aluminium silicon magnesium alloy,False
+Aluminium Silicon Zinc Alloy,Conductor,aluminium silicon zinc alloy,False
+Aluminium Titanium Alloy,Conductor,aluminium titanium alloy,False
+Aluminium Tungsten Alloy,Conductor,aluminium tungsten alloy,False
+Aluminium Vanadium Alloy,Conductor,aluminium vanadium alloy,False
+Aluminium Wire,Conductor,aluminium wire,False
+Aluminium Zinc Alloy,Conductor,aluminium zinc alloy,False
+Aluminium Zinc Magnesium,Conductor,aluminium zinc magnesium,False
+Aluminium Zinc Magnesium Alloy,Conductor,aluminium zinc magnesium alloy,False
+Aluminium Zinc Magnesium Copper,Conductor,aluminium zinc magnesium copper,False
+Aluminium Zinc Magnesium Copper Alloy,Conductor,aluminium zinc magnesium copper alloy,False
+Aluminium Zirconium Alloy,Conductor,aluminium zirconium alloy,False
+Aluminium-Boron Alloy,Conductor,aluminium boron alloy,False
+Aluminium-Bronze Alloy,Conductor,aluminium bronze alloy,False
+Aluminium-Calcium Alloy,Conductor,aluminium calcium alloy,False
+Aluminium-Carbon Composite,Conductor,aluminium carbon composite,False
+Aluminium-Cobalt Alloy,Conductor,aluminium cobalt alloy,False
+Aluminium-Copper-Lithium Alloy,Conductor,aluminium copper lithium alloy,False
+Aluminium-Copper-Manganese Alloy,Conductor,aluminium copper manganese alloy,False
+Aluminium-Graphite Composite,Conductor,aluminium graphite composite,False
+Aluminium-Lead Alloy,Conductor,aluminium lead alloy,False
+Aluminium-Magnesium-Copper Alloy,Conductor,aluminium magnesium copper alloy,False
+Aluminium-Magnesium-Manganese Alloy,Conductor,aluminium magnesium manganese alloy,False
+Aluminium-Magnesium-Zinc Alloy,Conductor,aluminium magnesium zinc alloy,False
+Aluminium-Silver Alloy,Conductor,aluminium silver alloy,False
+Aluminium-Strontium Alloy,Conductor,aluminium strontium alloy,False
+Aluminium-Tin Alloy,Conductor,aluminium tin alloy,False
+Aluminium-Yttrium Alloy,Conductor,aluminium yttrium alloy,False
+Antimony,Conductor,antimony,False
+Arsenic,Conductor,arsenic,False
+Babbitt Metal,Conductor,babbitt metal,False
+Barium,Conductor,barium,False
+Bearing Steel,Conductor,bearing steel,False
+Bell Metal,Conductor,bell metal,False
+Beryllium,Conductor,beryllium,False
+Beryllium Copper,Conductor,beryllium copper,False
+Beryllium Copper C17200,Conductor,beryllium copper c17200,False
+Beryllium Copper C17510,Conductor,beryllium copper c17510,False
+Beryllium Wire,Conductor,beryllium wire,False
+Bismuth,Conductor,bismuth,False
+Bismuth Powder,Conductor,bismuth powder,False
+Bismuth-Tin Alloy,Conductor,bismuth tin alloy,False
+Brass,Conductor,brass,False
+Brass C260,Conductor,brass c260,False
+Brass C360,Conductor,brass c360,False
+Brass C464,Conductor,brass c464,False
+Brass C510,Conductor,brass c510,False
+Brass C630,Conductor,brass c630,False
+Brass Foil,Conductor,brass foil,False
+Brass Sheet,Conductor,brass sheet,False
+Brass Wire,Conductor,brass wire,False
+Bronze,Conductor,bronze,False
+Bronze C510,Conductor,bronze c510,False
+Bronze C521,Conductor,bronze c521,False
+Bronze C544,Conductor,bronze c544,False
+Bronze C614,Conductor,bronze c614,False
+Bronze C655,Conductor,bronze c655,False
+Bronze C903,Conductor,bronze c903,False
+Bronze C932,Conductor,bronze c932,False
+Bronze C954,Conductor,bronze c954,False
+Bronze C958,Conductor,bronze c958,False
+Bronze C964,Conductor,bronze c964,False
+Bronze Foil,Conductor,bronze foil,False
+Bronze Sheet,Conductor,bronze sheet,False
+Bronze Wire,Conductor,bronze wire,False
+Cadmium,Conductor,cadmium,False
+Calcium,Conductor,calcium,False
+Calcium Wire,Conductor,calcium wire,False
+Calcium-Silicon Alloy,Conductor,calcium silicon alloy,False
+Carbon,Conductor,carbon,False
+Carbon Nanotubes,Conductor,carbon nanotubes,False
+Carbon Steel,Conductor,carbon steel,False
+Cartridge Brass C26000,Conductor,cartridge brass c26000,False
+Cast Iron,Conductor,cast iron,False
+Cerium,Conductor,cerium,False
+Cesium,Conductor,cesium,False
+Chromel,Conductor,chromel,False
+Chromel A,Conductor,chromel a,False
+Chromium,Conductor,chromium,False
+Chromium Nanowires,Conductor,chromium nanowires,False
+Chromium Powder,Conductor,chromium powder,False
+Chromium Sheet,Conductor,chromium sheet,False
+Chromium Steel,Conductor,chromium steel,False
+Chromium Wire,Conductor,chromium wire,False
+Cobalt,Conductor,cobalt,False
+Cobalt Aluminium Alloy,Conductor,cobalt aluminium alloy,False
+Cobalt Chromium,Conductor,cobalt chromium,False
+Cobalt Chromium Alloy,Conductor,cobalt chromium alloy,False
+Cobalt Chromium Iron Alloy,Conductor,cobalt chromium iron alloy,False
+Cobalt Chromium Molybdenum Alloy,Conductor,cobalt chromium molybdenum alloy,False
+Cobalt Chromium Tungsten Alloy,Conductor,cobalt chromium tungsten alloy,False
+Cobalt Iron Alloy,Conductor,cobalt iron alloy,False
+Cobalt Iron Aluminium Alloy,Conductor,cobalt iron aluminium alloy,False
+Cobalt Iron Antimony Alloy,Conductor,cobalt iron antimony alloy,False
+Cobalt Iron Arsenic Alloy,Conductor,cobalt iron arsenic alloy,False
+Cobalt Iron Bismuth Alloy,Conductor,cobalt iron bismuth alloy,False
+Cobalt Iron Boron Alloy,Conductor,cobalt iron boron alloy,False
+Cobalt Iron Bromine Alloy,Conductor,cobalt iron bromine alloy,False
+Cobalt Iron Calcium Alloy,Conductor,cobalt iron calcium alloy,False
+Cobalt Iron Carbon Alloy,Conductor,cobalt iron carbon alloy,False
+Cobalt Iron Chlorine Alloy,Conductor,cobalt iron chlorine alloy,False
+Cobalt Iron Chromium Alloy,Conductor,cobalt iron chromium alloy,False
+Cobalt Iron Copper Alloy,Conductor,cobalt iron copper alloy,False
+Cobalt Iron Fluorine Alloy,Conductor,cobalt iron fluorine alloy,False
+Cobalt Iron Gold Alloy,Conductor,cobalt iron gold alloy,False
+Cobalt Iron Hafnium Alloy,Conductor,cobalt iron hafnium alloy,False
+Cobalt Iron Hydrogen Alloy,Conductor,cobalt iron hydrogen alloy,False
+Cobalt Iron Iodine Alloy,Conductor,cobalt iron iodine alloy,False
+Cobalt Iron Iridium Alloy,Conductor,cobalt iron iridium alloy,False
+Cobalt Iron Lead Alloy,Conductor,cobalt iron lead alloy,False
+Cobalt Iron Magnesium Alloy,Conductor,cobalt iron magnesium alloy,False
+Cobalt Iron Manganese Alloy,Conductor,cobalt iron manganese alloy,False
+Cobalt Iron Molybdenum Alloy,Conductor,cobalt iron molybdenum alloy,False
+Cobalt Iron Nickel Alloy,Conductor,cobalt iron nickel alloy,False
+Cobalt Iron Niobium Alloy,Conductor,cobalt iron niobium alloy,False
+Cobalt Iron Nitrogen Alloy,Conductor,cobalt iron nitrogen alloy,False
+Cobalt Iron Osmium Alloy,Conductor,cobalt iron osmium alloy,False
+Cobalt Iron Oxygen Alloy,Conductor,cobalt iron oxygen alloy,False
+Cobalt Iron Palladium Alloy,Conductor,cobalt iron palladium alloy,False
+Cobalt Iron Phosphorus Alloy,Conductor,cobalt iron phosphorus alloy,False
+Cobalt Iron Platinum Alloy,Conductor,cobalt iron platinum alloy,False
+Cobalt Iron Rhenium Alloy,Conductor,cobalt iron rhenium alloy,False
+Cobalt Iron Rhodium Alloy,Conductor,cobalt iron rhodium alloy,False
+Cobalt Iron Ruthenium Alloy,Conductor,cobalt iron ruthenium alloy,False
+Cobalt Iron Selenium Alloy,Conductor,cobalt iron selenium alloy,False
+Cobalt Iron Silicon Alloy,Conductor,cobalt iron silicon alloy,False
+Cobalt Iron Silver Alloy,Conductor,cobalt iron silver alloy,False
+Cobalt Iron Sulphur Alloy,Conductor,cobalt iron sulphur alloy,False
+Cobalt Iron Tantalum Alloy,Conductor,cobalt iron tantalum alloy,False
+Cobalt Iron Tellurium Alloy,Conductor,cobalt iron tellurium alloy,False
+Cobalt Iron Tin Alloy,Conductor,cobalt iron tin alloy,False
+Cobalt Iron Titanium Alloy,Conductor,cobalt iron titanium alloy,False
+Cobalt Iron Tungsten Alloy,Conductor,cobalt iron tungsten alloy,False
+Cobalt Iron Vanadium Alloy,Conductor,cobalt iron vanadium alloy,False
+Cobalt Iron Zinc Alloy,Conductor,cobalt iron zinc alloy,False
+Cobalt Iron Zirconium Alloy,Conductor,cobalt iron zirconium alloy,False
+Cobalt Manganese Alloy,Conductor,cobalt manganese alloy,False
+Cobalt Nanowires,Conductor,cobalt nanowires,False
+Cobalt Nickel,Conductor,cobalt nickel,False
+Cobalt Nickel Alloy,Conductor,cobalt nickel alloy,False
+Cobalt Nickel Aluminium Alloy,Conductor,cobalt nickel aluminium alloy,False
+Cobalt Nickel Chromium Alloy,Conductor,cobalt nickel chromium alloy,False
+Cobalt Nickel Chromium Molybdenum Alloy,Conductor,cobalt nickel chromium molybdenum alloy,False
+Cobalt Nickel Iron Alloy,Conductor,cobalt nickel iron alloy,False
+Cobalt Nickel Molybdenum Alloy,Conductor,cobalt nickel molybdenum alloy,False
+Cobalt Nickel Titanium Alloy,Conductor,cobalt nickel titanium alloy,False
+Cobalt Nickel Tungsten Alloy,Conductor,cobalt nickel tungsten alloy,False
+Cobalt Nickel Vanadium Alloy,Conductor,cobalt nickel vanadium alloy,False
+Cobalt Nickel Zirconium Alloy,Conductor,cobalt nickel zirconium alloy,False
+Cobalt Powder,Conductor,cobalt powder,False
+Cobalt Sheet,Conductor,cobalt sheet,False
+Cobalt Titanium Alloy,Conductor,cobalt titanium alloy,False
+Cobalt Tungsten,Conductor,cobalt tungsten,False
+Cobalt Wire,Conductor,cobalt wire,False
+Cobalt-Molybdenum Alloy,Conductor,cobalt molybdenum alloy,False
+Cobalt-Tungsten Alloy,Conductor,cobalt tungsten alloy,False
+Constantan,Conductor,constantan,False
+Copper,Conductor,copper,False
+Copper Aluminium Alloy,Conductor,copper aluminium alloy,False
+Copper Aluminium Nickel Alloy,Conductor,copper aluminium nickel alloy,False
+Copper Beryllium,Conductor,copper beryllium,False
+Copper Beryllium Alloy,Conductor,copper beryllium alloy,False
+Copper Beryllium Cobalt Alloy,Conductor,copper beryllium cobalt alloy,False
+Copper C10100,Conductor,copper c10100,False
+Copper C10200,Conductor,copper c10200,False
+Copper C10300,Conductor,copper c10300,False
+Copper C10400,Conductor,copper c10400,False
+Copper C10500,Conductor,copper c10500,False
+Copper C10700,Conductor,copper c10700,False
+Copper C10800,Conductor,copper c10800,False
+Copper C10900,Conductor,copper c10900,False
+Copper C11000,Conductor,copper c11000,False
+Copper C11100,Conductor,copper c11100,False
+Copper C11300,Conductor,copper c11300,False
+Copper C11400,Conductor,copper c11400,False
+Copper C11500,Conductor,copper c11500,False
+Copper C11600,Conductor,copper c11600,False
+Copper C12000,Conductor,copper c12000,False
+Copper C12200,Conductor,copper c12200,False
+Copper C12300,Conductor,copper c12300,False
+Copper C12500,Conductor,copper c12500,False
+Copper C12700,Conductor,copper c12700,False
+Copper C13000,Conductor,copper c13000,False
+Copper C14200,Conductor,copper c14200,False
+Copper C14415,Conductor,copper c14415,False
+Copper C14420,Conductor,copper c14420,False
+Copper C14500,Conductor,copper c14500,False
+Copper C14700,Conductor,copper c14700,False
+Copper C15000,Conductor,copper c15000,False
+Copper C15100,Conductor,copper c15100,False
+Copper C15500,Conductor,copper c15500,False
+Copper C16200,Conductor,copper c16200,False
+Copper C16500,Conductor,copper c16500,False
+Copper C17000,Conductor,copper c17000,False
+Copper C17200,Conductor,copper c17200,False
+Copper C17300,Conductor,copper c17300,False
+Copper C17500,Conductor,copper c17500,False
+Copper C17510,Conductor,copper c17510,False
+Copper C18000,Conductor,copper c18000,False
+Copper C18150,Conductor,copper c18150,False
+Copper C18200,Conductor,copper c18200,False
+Copper C18400,Conductor,copper c18400,False
+Copper C18700,Conductor,copper c18700,False
+Copper C19000,Conductor,copper c19000,False
+Copper C19200,Conductor,copper c19200,False
+Copper C19400,Conductor,copper c19400,False
+Copper C19500,Conductor,copper c19500,False
+Copper C19700,Conductor,copper c19700,False
+Copper C19900,Conductor,copper c19900,False
+Copper C21000,Conductor,copper c21000,False
+Copper C22000,Conductor,copper c22000,False
+Copper C23000,Conductor,copper c23000,False
+Copper C24000,Conductor,copper c24000,False
+Copper C26000,Conductor,copper c26000,False
+Copper C27000,Conductor,copper c27000,False
+Copper C28000,Conductor,copper c28000,False
+Copper C33000,Conductor,copper c33000,False
+Copper C35300,Conductor,copper c35300,False
+Copper C36000,Conductor,copper c36000,False
+Copper C36500,Conductor,copper c36500,False
+Copper C37000,Conductor,copper c37000,False
+Copper C37700,Conductor,copper c37700,False
+Copper C38500,Conductor,copper c38500,False
+Copper C40500,Conductor,copper c40500,False
+Copper C40800,Conductor,copper c40800,False
+Copper C44300,Conductor,copper c44300,False
+Copper C46400,Conductor,copper c46400,False
+Copper C48200,Conductor,copper c48200,False
+Copper C48500,Conductor,copper c48500,False
+Copper C51000,Conductor,copper c51000,False
+Copper C52100,Conductor,copper c52100,False
+Copper C52400,Conductor,copper c52400,False
+Copper C53400,Conductor,copper c53400,False
+Copper C54400,Conductor,copper c54400,False
+Copper C60800,Conductor,copper c60800,False
+Copper C61300,Conductor,copper c61300,False
+Copper C61400,Conductor,copper c61400,False
+Copper C62300,Conductor,copper c62300,False
+Copper C63000,Conductor,copper c63000,False
+Copper C63200,Conductor,copper c63200,False
+Copper C64200,Conductor,copper c64200,False
+Copper C65100,Conductor,copper c65100,False
+Copper C65500,Conductor,copper c65500,False
+Copper C66100,Conductor,copper c66100,False
+Copper C66400,Conductor,copper c66400,False
+Copper C66700,Conductor,copper c66700,False
+Copper C67000,Conductor,copper c67000,False
+Copper C70600,Conductor,copper c70600,False
+Copper C71000,Conductor,copper c71000,False
+Copper C71500,Conductor,copper c71500,False
+Copper C72200,Conductor,copper c72200,False
+Copper C72500,Conductor,copper c72500,False
+Copper C75200,Conductor,copper c75200,False
+Copper C76200,Conductor,copper c76200,False
+Copper C77000,Conductor,copper c77000,False
+Copper C77400,Conductor,copper c77400,False
+Copper C78600,Conductor,copper c78600,False
+Copper C79200,Conductor,copper c79200,False
+Copper C79400,Conductor,copper c79400,False
+Copper C79600,Conductor,copper c79600,False
+Copper C79800,Conductor,copper c79800,False
+Copper C80000,Conductor,copper c80000,False
+Copper C81000,Conductor,copper c81000,False
+Copper C82000,Conductor,copper c82000,False
+Copper C83000,Conductor,copper c83000,False
+Copper C84000,Conductor,copper c84000,False
+Copper C85000,Conductor,copper c85000,False
+Copper C86000,Conductor,copper c86000,False
+Copper C87000,Conductor,copper c87000,False
+Copper C88000,Conductor,copper c88000,False
+Copper C89000,Conductor,copper c89000,False
+Copper Cadmium Alloy,Conductor,copper cadmium alloy,False
+Copper Chromium Alloy,Conductor,copper chromium alloy,False
+Copper Chromium Zirconium,Conductor,copper chromium zirconium,False
+Copper Chromium Zirconium Alloy,Conductor,copper chromium zirconium alloy,False
+Copper Cobalt Alloy,Conductor,copper cobalt alloy,False
+Copper Foil,Conductor,copper foil,False
+Copper Gold Alloy,Conductor,copper gold alloy,False
+Copper Hafnium Alloy,Conductor,copper hafnium alloy,False
+Copper Iron Alloy,Conductor,copper iron alloy,False
+Copper Iron Phosphorus Alloy,Conductor,copper iron phosphorus alloy,False
+Copper Manganese Alloy,Conductor,copper manganese alloy,False
+Copper Mesh,Conductor,copper mesh,False
+Copper Nanowires,Conductor,copper nanowires,False
+Copper Nickel Alloy,Conductor,copper nickel alloy,False
+Copper Nickel Aluminium Alloy,Conductor,copper nickel aluminium alloy,False
+Copper Nickel Chromium Alloy,Conductor,copper nickel chromium alloy,False
+Copper Nickel Cobalt Alloy,Conductor,copper nickel cobalt alloy,False
+Copper Nickel Gold Alloy,Conductor,copper nickel gold alloy,False
+Copper Nickel Iron Alloy,Conductor,copper nickel iron alloy,False
+Copper Nickel Manganese Alloy,Conductor,copper nickel manganese alloy,False
+Copper Nickel Phosphorus Alloy,Conductor,copper nickel phosphorus alloy,False
+Copper Nickel Silicon,Conductor,copper nickel silicon,False
+Copper Nickel Silicon Alloy,Conductor,copper nickel silicon alloy,False
+Copper Nickel Silver Alloy,Conductor,copper nickel silver alloy,False
+Copper Nickel Tin Alloy,Conductor,copper nickel tin alloy,False
+Copper Nickel Titanium Alloy,Conductor,copper nickel titanium alloy,False
+Copper Nickel Zinc Alloy,Conductor,copper nickel zinc alloy,False
+Copper Nickel Zirconium Alloy,Conductor,copper nickel zirconium alloy,False
+Copper Palladium Alloy,Conductor,copper palladium alloy,False
+Copper Platinum Alloy,Conductor,copper platinum alloy,False
+Copper Powder,Conductor,copper powder,False
+Copper Rhodium Alloy,Conductor,copper rhodium alloy,False
+Copper Selenium Alloy,Conductor,copper selenium alloy,False
+Copper Sheet,Conductor,copper sheet,False
+Copper Silicon Alloy,Conductor,copper silicon alloy,False
+Copper Silicon Magnesium Alloy,Conductor,copper silicon magnesium alloy,False
+Copper Silver Alloy,Conductor,copper silver alloy,False
+Copper Silver Phosphorus Alloy,Conductor,copper silver phosphorus alloy,False
+Copper Sulphur Alloy,Conductor,copper sulphur alloy,False
+Copper Tellurium Alloy,Conductor,copper tellurium alloy,False
+Copper Tin Alloy,Conductor,copper tin alloy,False
+Copper Tin Nickel Alloy,Conductor,copper tin nickel alloy,False
+Copper Tin Phosphorus Alloy,Conductor,copper tin phosphorus alloy,False
+Copper Tin Zinc Alloy,Conductor,copper tin zinc alloy,False
+Copper Titanium Alloy,Conductor,copper titanium alloy,False
+Copper Tungsten,Conductor,copper tungsten,False
+Copper Wire,Conductor,copper wire,False
+Copper Zinc Alloy,Conductor,copper zinc alloy,False
+Copper Zinc Nickel Alloy,Conductor,copper zinc nickel alloy,False
+Copper Zirconium Alloy,Conductor,copper zirconium alloy,False
+Copper-Aluminium-Iron Alloy,Conductor,copper aluminium iron alloy,False
+Copper-Aluminium-Manganese Alloy,Conductor,copper aluminium manganese alloy,False
+Copper-Beryllium-Nickel Alloy,Conductor,copper beryllium nickel alloy,False
+Copper-Chromium-Nickel Alloy,Conductor,copper chromium nickel alloy,False
+Copper-Chromium-Silver Alloy,Conductor,copper chromium silver alloy,False
+Copper-Chromium-Zirconium-Magnesium Alloy,Conductor,copper chromium zirconium magnesium alloy,False
+Copper-Cobalt-Nickel Alloy,Conductor,copper cobalt nickel alloy,False
+Copper-Indium Alloy,Conductor,copper indium alloy,False
+Copper-Magnesium Alloy,Conductor,copper magnesium alloy,False
+Copper-Manganese-Nickel Alloy,Conductor,copper manganese nickel alloy,False
+Copper-Nickel-Silicon-Magnesium Alloy,Conductor,copper nickel silicon magnesium alloy,False
+Copper-Phosphorus Alloy,Conductor,copper phosphorus alloy,False
+Copper-Silicon-Manganese Alloy,Conductor,copper silicon manganese alloy,False
+Copper-Sulfur Alloy,Conductor,copper sulfur alloy,False
+Copper-Zinc-Lead Alloy,Conductor,copper zinc lead alloy,False
+Copper-Zinc-Tin Alloy,Conductor,copper zinc tin alloy,False
+Copper-Zirconium-Chromium Alloy,Conductor,copper zirconium chromium alloy,False
+Cupronickel,Conductor,cupronickel,False
+Cupronickel 70/30,Conductor,cupronickel 70 30,False
+Cupronickel 90/10,Conductor,cupronickel 90 10,False
+Dilver,Conductor,dilver,False
+Ductile Iron,Conductor,ductile iron,False
+Dysprosium,Conductor,dysprosium,False
+Electrical Steel,Conductor,electrical steel,False
+Elinvar,Conductor,elinvar,False
+Erbium,Conductor,erbium,False
+Europium,Conductor,europium,False
+Fernico,Conductor,fernico,False
+Francium,Conductor,francium,False
+Free Cutting Brass C36000,Conductor,free cutting brass c36000,False
+Gadolinium,Conductor,gadolinium,False
+Gallium,Conductor,gallium,False
+Gallium-Indium Alloy,Conductor,gallium indium alloy,False
+Gallium-Tin Alloy,Conductor,gallium tin alloy,False
+Galvanised Steel,Conductor,galvanised steel,False
+German Silver,Conductor,german silver,False
+Gold,Conductor,gold,False
+Gold C101,Conductor,gold c101,False
+Gold C110,Conductor,gold c110,False
+Gold C120,Conductor,gold c120,False
+Gold C130,Conductor,gold c130,False
+Gold C140,Conductor,gold c140,False
+Gold C150,Conductor,gold c150,False
+Gold C160,Conductor,gold c160,False
+Gold C170,Conductor,gold c170,False
+Gold C180,Conductor,gold c180,False
+Gold C190,Conductor,gold c190,False
+Gold C200,Conductor,gold c200,False
+Gold C210,Conductor,gold c210,False
+Gold C220,Conductor,gold c220,False
+Gold C230,Conductor,gold c230,False
+Gold C240,Conductor,gold c240,False
+Gold Copper,Conductor,gold copper,False
+Gold Foil,Conductor,gold foil,False
+Gold Leaf,Conductor,gold leaf,False
+Gold Nanowires,Conductor,gold nanowires,False
+Gold Powder,Conductor,gold powder,False
+Gold Sheet,Conductor,gold sheet,False
+Gold Silver,Conductor,gold silver,False
+Gold Wire,Conductor,gold wire,False
+Gold-Copper Alloy,Conductor,gold copper alloy,False
+Gold-Silver Alloy,Conductor,gold silver alloy,False
+Graphene,Conductor,graphene,False
+Graphite,Conductor,graphite,False
+Grey Cast Iron,Conductor,grey cast iron,False
+Gunmetal,Conductor,gunmetal,False
+Gunmetal LG2,Conductor,gunmetal lg2,False
+Gunmetal LG4,Conductor,gunmetal lg4,False
+Hadfield Steel,Conductor,hadfield steel,False
+Hafnium,Conductor,hafnium,False
+Hafnium Powder,Conductor,hafnium powder,False
+Hastelloy,Conductor,hastelloy,False
+Hastelloy B-3,Conductor,hastelloy b 3,False
+Hastelloy C-276,Conductor,hastelloy c 276,False
+Hastelloy X,Conductor,hastelloy x,False
+Haynes 188,Conductor,haynes 188,False
+Haynes 230,Conductor,haynes 230,False
+High Carbon Steel,Conductor,high carbon steel,False
+High Speed Steel,Conductor,high speed steel,False
+Holmium,Conductor,holmium,False
+Inconel,Conductor,inconel,False
+Inconel 600,Conductor,inconel 600,False
+Inconel 625,Conductor,inconel 625,False
+Inconel 718,Conductor,inconel 718,False
+Indium,Conductor,indium,False
+Indium-Gallium Alloy,Conductor,indium gallium alloy,False
+Indium-Tin Alloy,Conductor,indium tin alloy,False
+Invar,Conductor,invar,False
+Iridium,Conductor,iridium,False
+Iridium Powder,Conductor,iridium powder,False
+Iridium Wire,Conductor,iridium wire,False
+Iron,Conductor,iron,False
+Iron Nanowires,Conductor,iron nanowires,False
+Iron Powder,Conductor,iron powder,False
+Iron Wire,Conductor,iron wire,False
+Iron-Chromium Alloy,Conductor,iron chromium alloy,False
+Iron-Nickel Alloy,Conductor,iron nickel alloy,False
+Kanthal,Conductor,kanthal,False
+Kanthal A-1,Conductor,kanthal a 1,False
+Kanthal A1,Conductor,kanthal a1,False
+Kanthal AF,Conductor,kanthal af,False
+Kovar,Conductor,kovar,False
+Lanthanum,Conductor,lanthanum,False
+Lead,Conductor,lead,False
+Lead Powder,Conductor,lead powder,False
+Lead Sheet,Conductor,lead sheet,False
+Lead Wire,Conductor,lead wire,False
+Lead-Tin Alloy,Conductor,lead tin alloy,False
+Lead-Tin Solder,Conductor,lead tin solder,False
+Leaded Brass,Conductor,leaded brass,False
+Lithium,Conductor,lithium,False
+Lithium Aluminium Alloy,Conductor,lithium aluminium alloy,False
+Lithium Wire,Conductor,lithium wire,False
+Lithium-Magnesium Alloy,Conductor,lithium magnesium alloy,False
+Low Carbon Steel,Conductor,low carbon steel,False
+Lutetium,Conductor,lutetium,False
+Magnesium,Conductor,magnesium,False
+Magnesium Alloy,Conductor,magnesium alloy,False
+Magnesium Aluminium,Conductor,magnesium aluminium,False
+Magnesium Lithium,Conductor,magnesium lithium,False
+Magnesium Manganese,Conductor,magnesium manganese,False
+Magnesium Powder,Conductor,magnesium powder,False
+Magnesium Ribbon,Conductor,magnesium ribbon,False
+Magnesium Zinc,Conductor,magnesium zinc,False
+Magnesium-Aluminium Alloy,Conductor,magnesium aluminium alloy,False
+Magnesium-Antimony Alloy,Conductor,magnesium antimony alloy,False
+Magnesium-Bismuth Alloy,Conductor,magnesium bismuth alloy,False
+Magnesium-Cerium Alloy,Conductor,magnesium cerium alloy,False
+Magnesium-Chromium Alloy,Conductor,magnesium chromium alloy,False
+Magnesium-Cobalt Alloy,Conductor,magnesium cobalt alloy,False
+Magnesium-Copper Alloy,Conductor,magnesium copper alloy,False
+Magnesium-Dysprosium Alloy,Conductor,magnesium dysprosium alloy,False
+Magnesium-Erbium Alloy,Conductor,magnesium erbium alloy,False
+Magnesium-Gadolinium Alloy,Conductor,magnesium gadolinium alloy,False
+Magnesium-Gold Alloy,Conductor,magnesium gold alloy,False
+Magnesium-Iridium Alloy,Conductor,magnesium iridium alloy,False
+Magnesium-Lead Alloy,Conductor,magnesium lead alloy,False
+Magnesium-Lithium Alloy,Conductor,magnesium lithium alloy,False
+Magnesium-Manganese Alloy,Conductor,magnesium manganese alloy,False
+Magnesium-Molybdenum Alloy,Conductor,magnesium molybdenum alloy,False
+Magnesium-Neodymium Alloy,Conductor,magnesium neodymium alloy,False
+Magnesium-Nickel Alloy,Conductor,magnesium nickel alloy,False
+Magnesium-Niobium Alloy,Conductor,magnesium niobium alloy,False
+Magnesium-Osmium Alloy,Conductor,magnesium osmium alloy,False
+Magnesium-Palladium Alloy,Conductor,magnesium palladium alloy,False
+Magnesium-Platinum Alloy,Conductor,magnesium platinum alloy,False
+Magnesium-Rare Earth Alloy,Conductor,magnesium rare earth alloy,False
+Magnesium-Rhenium Alloy,Conductor,magnesium rhenium alloy,False
+Magnesium-Rhodium Alloy,Conductor,magnesium rhodium alloy,False
+Magnesium-Ruthenium Alloy,Conductor,magnesium ruthenium alloy,False
+Magnesium-Samarium Alloy,Conductor,magnesium samarium alloy,False
+Magnesium-Scandium Alloy,Conductor,magnesium scandium alloy,False
+Magnesium-Silver Alloy,Conductor,magnesium silver alloy,False
+Magnesium-Tantalum Alloy,Conductor,magnesium tantalum alloy,False
+Magnesium-Thorium Alloy,Conductor,magnesium thorium alloy,False
+Magnesium-Tin Alloy,Conductor,magnesium tin alloy,False
+Magnesium-Titanium Alloy,Conductor,magnesium titanium alloy,False
+Magnesium-Tungsten Alloy,Conductor,magnesium tungsten alloy,False
+Magnesium-Vanadium Alloy,Conductor,magnesium vanadium alloy,False
+Magnesium-Yttrium Alloy,Conductor,magnesium yttrium alloy,False
+Magnesium-Zinc Alloy,Conductor,magnesium zinc alloy,False
+Magnesium-Zirconium Alloy,Conductor,magnesium zirconium alloy,False
+Manganese,Conductor,manganese,False
+Manganese Bronze,Conductor,manganese bronze,False
+Manganese Bronze C67500,Conductor,manganese bronze c67500,False
+Manganese Powder,Conductor,manganese powder,False
+Manganese Steel,Conductor,manganese steel,False
+Manganese Wire,Conductor,manganese wire,False
+Manganese-Copper Alloy,Conductor,manganese copper alloy,False
+Manganese-Nickel Alloy,Conductor,manganese nickel alloy,False
+Manganin,Conductor,manganin,False
+Maraging Steel,Conductor,maraging steel,False
+Mercury,Conductor,mercury,False
+Mercury-Thallium Alloy,Conductor,mercury thallium alloy,False
+Molybdenum,Conductor,molybdenum,False
+Molybdenum Copper,Conductor,molybdenum copper,False
+Molybdenum Foil,Conductor,molybdenum foil,False
+Molybdenum Nanowires,Conductor,molybdenum nanowires,False
+Molybdenum Powder,Conductor,molybdenum powder,False
+Molybdenum Sheet,Conductor,molybdenum sheet,False
+Molybdenum Steel,Conductor,molybdenum steel,False
+Molybdenum Wire,Conductor,molybdenum wire,False
+Monel,Conductor,monel,False
+Monel 400,Conductor,monel 400,False
+Monel K-500,Conductor,monel k 500,False
+Mu-metal,Conductor,mu metal,False
+Mumetal,Conductor,mumetal,False
+Naval Brass C46400,Conductor,naval brass c46400,False
+Neodymium,Conductor,neodymium,False
+Nichrome,Conductor,nichrome,False
+Nichrome 60,Conductor,nichrome 60,False
+Nichrome 80,Conductor,nichrome 80,False
+Nichrome 80/20,Conductor,nichrome 80 20,False
+Nickel,Conductor,nickel,False
+Nickel 200,Conductor,nickel 200,False
+Nickel 201,Conductor,nickel 201,False
+Nickel 205,Conductor,nickel 205,False
+Nickel 270,Conductor,nickel 270,False
+Nickel Aluminium,Conductor,nickel aluminium,False
+Nickel Aluminium Bronze,Conductor,nickel aluminium bronze,False
+Nickel Brass,Conductor,nickel brass,False
+Nickel Bronze,Conductor,nickel bronze,False
+Nickel Chromium,Conductor,nickel chromium,False
+Nickel Chromium Iron,Conductor,nickel chromium iron,False
+Nickel Chromium Iron Molybdenum,Conductor,nickel chromium iron molybdenum,False
+Nickel Chromium Molybdenum,Conductor,nickel chromium molybdenum,False
+Nickel Cobalt,Conductor,nickel cobalt,False
+Nickel Copper,Conductor,nickel copper,False
+Nickel Copper Iron,Conductor,nickel copper iron,False
+Nickel Copper Manganese,Conductor,nickel copper manganese,False
+Nickel Copper Zinc,Conductor,nickel copper zinc,False
+Nickel Foil,Conductor,nickel foil,False
+Nickel Gold Alloy,Conductor,nickel gold alloy,False
+Nickel Iridium Alloy,Conductor,nickel iridium alloy,False
+Nickel Iron,Conductor,nickel iron,False
+Nickel Manganese,Conductor,nickel manganese,False
+Nickel Mesh,Conductor,nickel mesh,False
+Nickel Molybdenum,Conductor,nickel molybdenum,False
+Nickel Nanowires,Conductor,nickel nanowires,False
+Nickel Niobium,Conductor,nickel niobium,False
+Nickel Osmium Alloy,Conductor,nickel osmium alloy,False
+Nickel Palladium Alloy,Conductor,nickel palladium alloy,False
+Nickel Platinum Alloy,Conductor,nickel platinum alloy,False
+Nickel Powder,Conductor,nickel powder,False
+Nickel Rhodium Alloy,Conductor,nickel rhodium alloy,False
+Nickel Ruthenium Alloy,Conductor,nickel ruthenium alloy,False
+Nickel Sheet,Conductor,nickel sheet,False
+Nickel Silver,Conductor,nickel silver,False
+Nickel Silver Alloy,Conductor,nickel silver alloy,False
+Nickel Steel,Conductor,nickel steel,False
+Nickel Tantalum,Conductor,nickel tantalum,False
+Nickel Titanium,Conductor,nickel titanium,False
+Nickel Tungsten,Conductor,nickel tungsten,False
+Nickel Vanadium,Conductor,nickel vanadium,False
+Nickel Wire,Conductor,nickel wire,False
+Nickel Zirconium,Conductor,nickel zirconium,False
+Nickel-Aluminium Alloy,Conductor,nickel aluminium alloy,False
+Nickel-Chromium Alloy,Conductor,nickel chromium alloy,False
+Nickel-Chromium-Iron Alloy,Conductor,nickel chromium iron alloy,False
+Nickel-Copper Alloy,Conductor,nickel copper alloy,False
+Nickel-Iron Alloy,Conductor,nickel iron alloy,False
+Nickel-Molybdenum Alloy,Conductor,nickel molybdenum alloy,False
+Nickel-Titanium Alloy,Conductor,nickel titanium alloy,False
+Nimonic 80A,Conductor,nimonic 80a,False
+Nimonic 90,Conductor,nimonic 90,False
+Niobium,Conductor,niobium,False
+Niobium Powder,Conductor,niobium powder,False
+Niobium Wire,Conductor,niobium wire,False
+Osmium,Conductor,osmium,False
+Palladium,Conductor,palladium,False
+Palladium Foil,Conductor,palladium foil,False
+Palladium Nanowires,Conductor,palladium nanowires,False
+Palladium Powder,Conductor,palladium powder,False
+Palladium Sheet,Conductor,palladium sheet,False
+Palladium Wire,Conductor,palladium wire,False
+Permalloy,Conductor,permalloy,False
+Permendur,Conductor,permendur,False
+Pewter,Conductor,pewter,False
+Phosphor Bronze,Conductor,phosphor bronze,False
+Phosphor Bronze C51000,Conductor,phosphor bronze c51000,False
+Phosphor Bronze C52100,Conductor,phosphor bronze c52100,False
+Phosphorus,Conductor,phosphorus,False
+Platinum,Conductor,platinum,False
+Platinum C102,Conductor,platinum c102,False
+Platinum Foil,Conductor,platinum foil,False
+Platinum Iridium,Conductor,platinum iridium,False
+Platinum Nanowires,Conductor,platinum nanowires,False
+Platinum Powder,Conductor,platinum powder,False
+Platinum Rhodium,Conductor,platinum rhodium,False
+Platinum Sheet,Conductor,platinum sheet,False
+Platinum Wire,Conductor,platinum wire,False
+Platinum-Iridium Alloy,Conductor,platinum iridium alloy,False
+Platinum-Rhodium Alloy,Conductor,platinum rhodium alloy,False
+Plutonium,Conductor,plutonium,False
+Polonium,Conductor,polonium,False
+Potassium,Conductor,potassium,False
+Potassium Wire,Conductor,potassium wire,False
+Praseodymium,Conductor,praseodymium,False
+Red Brass C23000,Conductor,red brass c23000,False
+Rene 41,Conductor,rene 41,False
+Rhenium,Conductor,rhenium,False
+Rhenium Wire,Conductor,rhenium wire,False
+Rhodium,Conductor,rhodium,False
+Rhodium Powder,Conductor,rhodium powder,False
+Rhodium Wire,Conductor,rhodium wire,False
+Rubidium,Conductor,rubidium,False
+Ruthenium,Conductor,ruthenium,False
+Ruthenium Powder,Conductor,ruthenium powder,False
+Ruthenium Wire,Conductor,ruthenium wire,False
+Samarium,Conductor,samarium,False
+Scandium,Conductor,scandium,False
+Sendust,Conductor,sendust,False
+Silicon Bronze,Conductor,silicon bronze,False
+Silicon Bronze C65500,Conductor,silicon bronze c65500,False
+Silicon Steel,Conductor,silicon steel,False
+Silver,Conductor,silver,False
+Silver C100,Conductor,silver c100,False
+Silver C110,Conductor,silver c110,False
+Silver C120,Conductor,silver c120,False
+Silver C130,Conductor,silver c130,False
+Silver C150,Conductor,silver c150,False
+Silver C155,Conductor,silver c155,False
+Silver C160,Conductor,silver c160,False
+Silver C170,Conductor,silver c170,False
+Silver C180,Conductor,silver c180,False
+Silver C190,Conductor,silver c190,False
+Silver C200,Conductor,silver c200,False
+Silver C220,Conductor,silver c220,False
+Silver C230,Conductor,silver c230,False
+Silver C240,Conductor,silver c240,False
+Silver C250,Conductor,silver c250,False
+Silver C260,Conductor,silver c260,False
+Silver C270,Conductor,silver c270,False
+Silver C280,Conductor,silver c280,False
+Silver C300,Conductor,silver c300,False
+Silver C310,Conductor,silver c310,False
+Silver C320,Conductor,silver c320,False
+Silver C330,Conductor,silver c330,False
+Silver C340,Conductor,silver c340,False
+Silver C350,Conductor,silver c350,False
+Silver C360,Conductor,silver c360,False
+Silver C370,Conductor,silver c370,False
+Silver C380,Conductor,silver c380,False
+Silver C390,Conductor,silver c390,False
+Silver C400,Conductor,silver c400,False
+Silver C410,Conductor,silver c410,False
+Silver C420,Conductor,silver c420,False
+Silver C430,Conductor,silver c430,False
+Silver C440,Conductor,silver c440,False
+Silver C450,Conductor,silver c450,False
+Silver C460,Conductor,silver c460,False
+Silver C470,Conductor,silver c470,False
+Silver C480,Conductor,silver c480,False
+Silver C490,Conductor,silver c490,False
+Silver C500,Conductor,silver c500,False
+Silver C510,Conductor,silver c510,False
+Silver C520,Conductor,silver c520,False
+Silver C530,Conductor,silver c530,False
+Silver C540,Conductor,silver c540,False
+Silver C550,Conductor,silver c550,False
+Silver C560,Conductor,silver c560,False
+Silver C570,Conductor,silver c570,False
+Silver C580,Conductor,silver c580,False
+Silver C590,Conductor,silver c590,False
+Silver C600,Conductor,silver c600,False
+Silver C610,Conductor,silver c610,False
+Silver C620,Conductor,silver c620,False
+Silver C630,Conductor,silver c630,False
+Silver C640,Conductor,silver c640,False
+Silver C650,Conductor,silver c650,False
+Silver C660,Conductor,silver c660,False
+Silver C670,Conductor,silver c670,False
+Silver C680,Conductor,silver c680,False
+Silver C690,Conductor,silver c690,False
+Silver C700,Conductor,silver c700,False
+Silver C710,Conductor,silver c710,False
+Silver C720,Conductor,silver c720,False
+Silver C730,Conductor,silver c730,False
+Silver C740,Conductor,silver c740,False
+Silver C750,Conductor,silver c750,False
+Silver C760,Conductor,silver c760,False
+Silver C770,Conductor,silver c770,False
+Silver C780,Conductor,silver c780,False
+Silver C790,Conductor,silver c790,False
+Silver C800,Conductor,silver c800,False
+Silver C810,Conductor,silver c810,False
+Silver C820,Conductor,silver c820,False
+Silver C830,Conductor,silver c830,False
+Silver C840,Conductor,silver c840,False
+Silver C850,Conductor,silver c850,False
+Silver C860,Conductor,silver c860,False
+Silver C870,Conductor,silver c870,False
+Silver C880,Conductor,silver c880,False
+Silver C890,Conductor,silver c890,False
+Silver C900,Conductor,silver c900,False
+Silver C910,Conductor,silver c910,False
+Silver C920,Conductor,silver c920,False
+Silver C930,Conductor,silver c930,False
+Silver C940,Conductor,silver c940,False
+Silver C950,Conductor,silver c950,False
+Silver C960,Conductor,silver c960,False
+Silver C970,Conductor,silver c970,False
+Silver C980,Conductor,silver c980,False
+Silver C990,Conductor,silver c990,False
+Silver Copper,Conductor,silver copper,False
+Silver Foil,Conductor,silver foil,False
+Silver Leaf,Conductor,silver leaf,False
+Silver Nanowires,Conductor,silver nanowires,False
+Silver Palladium,Conductor,silver palladium,False
+Silver Powder,Conductor,silver powder,False
+Silver Sheet,Conductor,silver sheet,False
+Silver Wire,Conductor,silver wire,False
+Silver-Copper Alloy,Conductor,silver copper alloy,False
+Silver-Gold Alloy,Conductor,silver gold alloy,False
+Silver-Palladium Alloy,Conductor,silver palladium alloy,False
+Sodium,Conductor,sodium,False
+Sodium Potassium Alloy,Conductor,sodium potassium alloy,False
+Sodium Wire,Conductor,sodium wire,False
+Solder Alloy,Conductor,solder alloy,False
+Spring Steel,Conductor,spring steel,False
+Stainless Iron,Conductor,stainless iron,False
+Stainless Steel,Conductor,stainless steel,False
+Stainless Steel 13-8 Mo,Conductor,stainless steel 13 8 mo,False
+Stainless Steel 15-5 PH,Conductor,stainless steel 15 5 ph,False
+Stainless Steel 17-4 PH,Conductor,stainless steel 17 4 ph,False
+Stainless Steel 17-4PH,Conductor,stainless steel 17 4ph,False
+Stainless Steel 17-7 PH,Conductor,stainless steel 17 7 ph,False
+Stainless Steel 18-8,Conductor,stainless steel 18 8,False
+Stainless Steel 201,Conductor,stainless steel 201,False
+Stainless Steel 2205,Conductor,stainless steel 2205,False
+Stainless Steel 2205 Duplex,Conductor,stainless steel 2205 duplex,False
+Stainless Steel 2304 Duplex,Conductor,stainless steel 2304 duplex,False
+Stainless Steel 2507,Conductor,stainless steel 2507,False
+Stainless Steel 2507 Duplex,Conductor,stainless steel 2507 duplex,False
+Stainless Steel 254 SMO,Conductor,stainless steel 254 smo,False
+Stainless Steel 254SMO,Conductor,stainless steel 254smo,False
+Stainless Steel 301,Conductor,stainless steel 301,False
+Stainless Steel 302,Conductor,stainless steel 302,False
+Stainless Steel 303,Conductor,stainless steel 303,False
+Stainless Steel 304,Conductor,stainless steel 304,False
+Stainless Steel 304L,Conductor,stainless steel 304l,False
+Stainless Steel 305,Conductor,stainless steel 305,False
+Stainless Steel 309,Conductor,stainless steel 309,False
+Stainless Steel 309S,Conductor,stainless steel 309s,False
+Stainless Steel 310,Conductor,stainless steel 310,False
+Stainless Steel 310S,Conductor,stainless steel 310s,False
+Stainless Steel 314,Conductor,stainless steel 314,False
+Stainless Steel 316,Conductor,stainless steel 316,False
+Stainless Steel 316L,Conductor,stainless steel 316l,False
+Stainless Steel 317L,Conductor,stainless steel 317l,False
+Stainless Steel 321,Conductor,stainless steel 321,False
+Stainless Steel 321H,Conductor,stainless steel 321h,False
+Stainless Steel 347,Conductor,stainless steel 347,False
+Stainless Steel 347H,Conductor,stainless steel 347h,False
+Stainless Steel 347L,Conductor,stainless steel 347l,False
+Stainless Steel 410,Conductor,stainless steel 410,False
+Stainless Steel 420,Conductor,stainless steel 420,False
+Stainless Steel 420F,Conductor,stainless steel 420f,False
+Stainless Steel 430,Conductor,stainless steel 430,False
+Stainless Steel 430F,Conductor,stainless steel 430f,False
+Stainless Steel 430Ti,Conductor,stainless steel 430ti,False
+Stainless Steel 439,Conductor,stainless steel 439,False
+Stainless Steel 440A,Conductor,stainless steel 440a,False
+Stainless Steel 440B,Conductor,stainless steel 440b,False
+Stainless Steel 440C,Conductor,stainless steel 440c,False
+Stainless Steel 444,Conductor,stainless steel 444,False
+Stainless Steel 446,Conductor,stainless steel 446,False
+Stainless Steel 630,Conductor,stainless steel 630,False
+Stainless Steel 904L,Conductor,stainless steel 904l,False
+Stainless Steel 904L Duplex,Conductor,stainless steel 904l duplex,False
+Stainless Steel Mesh,Conductor,stainless steel mesh,False
+Steel,Conductor,steel,False
+Steel Foil,Conductor,steel foil,False
+Steel Sheet,Conductor,steel sheet,False
+Steel Wire,Conductor,steel wire,False
+Strontium,Conductor,strontium,False
+Sulphur,Conductor,sulphur,False
+Supermalloy,Conductor,supermalloy,False
+Tantalum,Conductor,tantalum,False
+Tantalum Powder,Conductor,tantalum powder,False
+Tantalum Wire,Conductor,tantalum wire,False
+Technetium,Conductor,technetium,False
+Terbium,Conductor,terbium,False
+Thallium,Conductor,thallium,False
+Thorium,Conductor,thorium,False
+Thulium,Conductor,thulium,False
+Tin,Conductor,tin,False
+Tin Bronze,Conductor,tin bronze,False
+Tin Foil,Conductor,tin foil,False
+Tin Powder,Conductor,tin powder,False
+Tin Sheet,Conductor,tin sheet,False
+Tin Wire,Conductor,tin wire,False
+Tin-Antimony Alloy,Conductor,tin antimony alloy,False
+Tin-Bismuth Solder,Conductor,tin bismuth solder,False
+Tin-Copper Solder,Conductor,tin copper solder,False
+Tin-Silver Solder,Conductor,tin silver solder,False
+Tin-Zinc Solder,Conductor,tin zinc solder,False
+Titanium,Conductor,titanium,False
+Titanium Alloy,Conductor,titanium alloy,False
+Titanium Aluminium,Conductor,titanium aluminium,False
+Titanium Foil,Conductor,titanium foil,False
+Titanium Mesh,Conductor,titanium mesh,False
+Titanium Molybdenum,Conductor,titanium molybdenum,False
+Titanium Nanowires,Conductor,titanium nanowires,False
+Titanium Nickel,Conductor,titanium nickel,False
+Titanium Powder,Conductor,titanium powder,False
+Titanium Sheet,Conductor,titanium sheet,False
+Titanium Vanadium,Conductor,titanium vanadium,False
+Titanium Wire,Conductor,titanium wire,False
+Titanium Zirconium,Conductor,titanium zirconium,False
+Titanium-Aluminium Alloy,Conductor,titanium aluminium alloy,False
+Titanium-Chromium Alloy,Conductor,titanium chromium alloy,False
+Titanium-Copper Alloy,Conductor,titanium copper alloy,False
+Titanium-Iron Alloy,Conductor,titanium iron alloy,False
+Titanium-Molybdenum Alloy,Conductor,titanium molybdenum alloy,False
+Titanium-Nickel Alloy,Conductor,titanium nickel alloy,False
+Titanium-Niobium Alloy,Conductor,titanium niobium alloy,False
+Titanium-Palladium Alloy,Conductor,titanium palladium alloy,False
+Titanium-Ruthenium Alloy,Conductor,titanium ruthenium alloy,False
+Titanium-Tantalum Alloy,Conductor,titanium tantalum alloy,False
+Titanium-Vanadium Alloy,Conductor,titanium vanadium alloy,False
+Titanium-Zirconium Alloy,Conductor,titanium zirconium alloy,False
+Tool Steel,Conductor,tool steel,False
+Tool Steel Alloy,Conductor,tool steel alloy,False
+Tungsten,Conductor,tungsten,False
+Tungsten Copper,Conductor,tungsten copper,False
+Tungsten Foil,Conductor,tungsten foil,False
+Tungsten Nanowires,Conductor,tungsten nanowires,False
+Tungsten Powder,Conductor,tungsten powder,False
+Tungsten Sheet,Conductor,tungsten sheet,False
+Tungsten Steel,Conductor,tungsten steel,False
+Tungsten Wire,Conductor,tungsten wire,False
+Uranium,Conductor,uranium,False
+Vanadium,Conductor,vanadium,False
+Vanadium Powder,Conductor,vanadium powder,False
+Waspaloy,Conductor,waspaloy,False
+White Cast Iron,Conductor,white cast iron,False
+White Metal,Conductor,white metal,False
+White Metal Babbitt,Conductor,white metal babbitt,False
+Wrought Iron,Conductor,wrought iron,False
+Yellow Brass C27000,Conductor,yellow brass c27000,False
+Ytterbium,Conductor,ytterbium,False
+Yttrium,Conductor,yttrium,False
+Zinc,Conductor,zinc,False
+Zinc Alloy,Conductor,zinc alloy,False
+Zinc Nanowires,Conductor,zinc nanowires,False
+Zinc Powder,Conductor,zinc powder,False
+Zinc Sheet,Conductor,zinc sheet,False
+Zinc Wire,Conductor,zinc wire,False
+Zirconium,Conductor,zirconium,False
+Zirconium Powder,Conductor,zirconium powder,False
+ABS Sheet,Insulator,abs sheet,False
+Acacia Gum,Insulator,acacia gum,False
+Acetate Fabric,Insulator,acetate fabric,False
+Acetate Fibre,Insulator,acetate fibre,False
+Acoustic Foam,Insulator,acoustic foam,False
+Acrylic,Insulator,acrylic,False
+Acrylic Adhesive Film,Insulator,acrylic adhesive film,False
+Acrylic Casting Resin,Insulator,acrylic casting resin,False
+Acrylic Conformal Coating,Insulator,acrylic conformal coating,False
+Acrylic Fabric,Insulator,acrylic fabric,False
+Acrylic Fibre,Insulator,acrylic fibre,False
+Acrylic Foam Tape,Insulator,acrylic foam tape,False
+Acrylic Insulation Rod,Insulator,acrylic insulation rod,False
+Acrylic Insulation Sheet,Insulator,acrylic insulation sheet,False
+Acrylic Potting Compound,Insulator,acrylic potting compound,False
+Acrylic Sealant,Insulator,acrylic sealant,False
+Acrylic Sheet,Insulator,acrylic sheet,False
+Acrylic Tubing,Insulator,acrylic tubing,False
+Acrylonitrile Butadiene Styrene,Insulator,acrylonitrile butadiene styrene,False
+Acrylonitrile Styrene Acrylate,Insulator,acrylonitrile styrene acrylate,False
+Aerated Concrete,Insulator,aerated concrete,False
+Aerogel Insulation Blanket,Insulator,aerogel insulation blanket,False
+Agar,Insulator,agar,False
+Agarose,Insulator,agarose,False
+Air,Insulator,air,False
+Albumin,Insulator,albumin,False
+Alkyd Insulating Varnish,Insulator,alkyd insulating varnish,False
+Alkyd Resin,Insulator,alkyd resin,False
+Almandine,Insulator,almandine,False
+Alumina Castable,Insulator,alumina castable,False
+Alumina Ceramic,Insulator,alumina ceramic,False
+Alumina Electrical Insulator,Insulator,alumina electrical insulator,False
+Alumina Fibre,Insulator,alumina fibre,False
+Alumina Fibre Blanket,Insulator,alumina fibre blanket,False
+Alumina Fibre Paper,Insulator,alumina fibre paper,False
+Alumina Insulation Brick,Insulator,alumina insulation brick,False
+Alumina Insulation Paper,Insulator,alumina insulation paper,False
+Alumina Insulation Tube,Insulator,alumina insulation tube,False
+Alumina Silicate Blanket,Insulator,alumina silicate blanket,False
+Alumina-Silica Composite,Insulator,alumina silica composite,False
+Aluminium Fluoride,Insulator,aluminium fluoride,False
+Aluminium Hydroxide,Insulator,aluminium hydroxide,False
+Aluminium Nitride Ceramic,Insulator,aluminium nitride ceramic,False
+Aluminium Oxide Powder,Insulator,aluminium oxide powder,False
+Aluminium Oxynitride,Insulator,aluminium oxynitride,False
+Aluminium Phosphate,Insulator,aluminium phosphate,False
+Aluminium Phosphate Ceramic,Insulator,aluminium phosphate ceramic,False
+Aluminium Silicate,Insulator,aluminium silicate,False
+Aluminium Sulphate,Insulator,aluminium sulphate,False
+Aluminium Titanate,Insulator,aluminium titanate,False
+Aluminium Titanate Ceramic,Insulator,aluminium titanate ceramic,False
+Aluminosilicate Glass,Insulator,aluminosilicate glass,False
+Aluminosilicate Glass Tube,Insulator,aluminosilicate glass tube,False
+Amber,Insulator,amber,False
+Ammonium Chloride Crystal,Insulator,ammonium chloride crystal,False
+Ammonium Nitrate,Insulator,ammonium nitrate,False
+Ammonium Sulphate,Insulator,ammonium sulphate,False
+Analcime,Insulator,analcime,False
+Analcime Mineral,Insulator,analcime mineral,False
+Andalusite,Insulator,andalusite,False
+Andradite,Insulator,andradite,False
+Anhydrite,Insulator,anhydrite,False
+Antigorite,Insulator,antigorite,False
+Apatite,Insulator,apatite,False
+Apophyllite,Insulator,apophyllite,False
+Aragonite,Insulator,aragonite,False
+Aramid Composite,Insulator,aramid composite,False
+Aramid Fibre,Insulator,aramid fibre,False
+Aramid Fibre Composite,Insulator,aramid fibre composite,False
+Aramid Fibre Paper,Insulator,aramid fibre paper,False
+Aramid Fibre Sheet,Insulator,aramid fibre sheet,False
+Aramid Honeycomb,Insulator,aramid honeycomb,False
+Aramid Insulation Paper,Insulator,aramid insulation paper,False
+Aramid Paper,Insulator,aramid paper,False
+Asphalt,Insulator,asphalt,False
+Asphaltite,Insulator,asphaltite,False
+Attapulgite,Insulator,attapulgite,False
+Bakelite,Insulator,bakelite,False
+Bakelite Insulation Sheet,Insulator,bakelite insulation sheet,False
+Bakelite Sheet,Insulator,bakelite sheet,False
+Bamboo Composite,Insulator,bamboo composite,False
+Bamboo Fabric,Insulator,bamboo fabric,False
+Barite,Insulator,barite,False
+Barium Hydroxide,Insulator,barium hydroxide,False
+Barium Oxide,Insulator,barium oxide,False
+Barium Oxide Powder,Insulator,barium oxide powder,False
+Barium Sulphate,Insulator,barium sulphate,False
+Barium Titanate,Insulator,barium titanate,True
+Barium Titanate Ceramic,Insulator,barium titanate ceramic,False
+Barium Zirconate,Insulator,barium zirconate,False
+Basalt Fibre,Insulator,basalt fibre,False
+Basalt Fibre Composite,Insulator,basalt fibre composite,False
+Bauxite,Insulator,bauxite,False
+Beeswax,Insulator,beeswax,False
+Beidellite,Insulator,beidellite,False
+Bentonite,Insulator,bentonite,False
+Benzoic Acid,Insulator,benzoic acid,False
+Beryllia Ceramic,Insulator,beryllia ceramic,False
+Beryllium Oxide,Insulator,beryllium oxide,False
+Beryllium Oxide Ceramic,Insulator,beryllium oxide ceramic,False
+Biotite,Insulator,biotite,False
+Bitumen,Insulator,bitumen,False
+Boehmite,Insulator,boehmite,False
+Boric Acid,Insulator,boric acid,False
+Boron Carbide Ceramic,Insulator,boron carbide ceramic,False
+Boron Nitride Ceramic,Insulator,boron nitride ceramic,False
+Boron Nitride Insulation Plate,Insulator,boron nitride insulation plate,False
+Boron Nitride Powder,Insulator,boron nitride powder,False
+Boron Oxide,Insulator,boron oxide,False
+Borosilicate Ceramic,Insulator,borosilicate ceramic,False
+Borosilicate Glass,Insulator,borosilicate glass,False
+Borosilicate Glass Tube,Insulator,borosilicate glass tube,False
+Braided Glass Fibre Sleeve,Insulator,braided glass fibre sleeve,False
+Brucite,Insulator,brucite,False
+Butyl Insulation Sheet,Insulator,butyl insulation sheet,False
+Butyl Rubber,Insulator,butyl rubber,False
+Butyl Rubber Gasket,Insulator,butyl rubber gasket,False
+Butyl Rubber Sheet,Insulator,butyl rubber sheet,False
+Butyl Rubber Tape,Insulator,butyl rubber tape,False
+Butyl Sealant,Insulator,butyl sealant,False
+CPVC Sheet,Insulator,cpvc sheet,False
+Cable Insulation Compound,Insulator,cable insulation compound,False
+Caesium Oxide,Insulator,caesium oxide,False
+Calcite,Insulator,calcite,False
+Calcium Aluminate,Insulator,calcium aluminate,False
+Calcium Aluminate Castable,Insulator,calcium aluminate castable,False
+Calcium Aluminate Cement,Insulator,calcium aluminate cement,False
+Calcium Aluminate Ceramic,Insulator,calcium aluminate ceramic,False
+Calcium Bromide,Insulator,calcium bromide,False
+Calcium Carbonate,Insulator,calcium carbonate,False
+Calcium Chloride,Insulator,calcium chloride,False
+Calcium Chloride Crystal,Insulator,calcium chloride crystal,False
+Calcium Fluoride,Insulator,calcium fluoride,False
+Calcium Fluoride Crystal,Insulator,calcium fluoride crystal,False
+Calcium Hydroxide,Insulator,calcium hydroxide,False
+Calcium Iodide,Insulator,calcium iodide,False
+Calcium Nitrate,Insulator,calcium nitrate,False
+Calcium Oxide,Insulator,calcium oxide,False
+Calcium Oxide Ceramic,Insulator,calcium oxide ceramic,False
+Calcium Oxide Powder,Insulator,calcium oxide powder,False
+Calcium Phosphate,Insulator,calcium phosphate,False
+Calcium Silicate,Insulator,calcium silicate,False
+Calcium Silicate Board,Insulator,calcium silicate board,False
+Calcium Silicate Insulation,Insulator,calcium silicate insulation,False
+Calcium Sulphate,Insulator,calcium sulphate,False
+Calcium Titanate,Insulator,calcium titanate,False
+Calcium Titanate Ceramic,Insulator,calcium titanate ceramic,False
+Calcium Zirconate,Insulator,calcium zirconate,False
+Calcium Zirconate Ceramic,Insulator,calcium zirconate ceramic,False
+Candelilla Wax,Insulator,candelilla wax,False
+Carbon Fibre Reinforced Polymer,Insulator,carbon fibre reinforced polymer,False
+Carboxymethyl Cellulose,Insulator,carboxymethyl cellulose,False
+Cardboard,Insulator,cardboard,False
+Carnauba Wax,Insulator,carnauba wax,False
+Carrageenan,Insulator,carrageenan,False
+Casein,Insulator,casein,False
+Casein Adhesive,Insulator,casein adhesive,False
+Castor Oil,Insulator,castor oil,False
+Celestite,Insulator,celestite,False
+Cellular Glass Block,Insulator,cellular glass block,False
+Cellulose,Insulator,cellulose,False
+Cellulose Acetate,Insulator,cellulose acetate,False
+Cellulose Acetate Butyrate,Insulator,cellulose acetate butyrate,False
+Cellulose Acetate Butyrate Sheet,Insulator,cellulose acetate butyrate sheet,False
+Cellulose Acetate Film,Insulator,cellulose acetate film,False
+Cellulose Ether,Insulator,cellulose ether,False
+Cellulose Insulation Board,Insulator,cellulose insulation board,False
+Cellulose Nitrate,Insulator,cellulose nitrate,False
+Cellulose Propionate,Insulator,cellulose propionate,False
+Cellulose Sponge,Insulator,cellulose sponge,False
+Cellulose Triacetate,Insulator,cellulose triacetate,False
+Cement Board,Insulator,cement board,False
+Ceramic,Insulator,ceramic,False
+Ceramic Bead Insulator,Insulator,ceramic bead insulator,False
+Ceramic Beads,Insulator,ceramic beads,False
+Ceramic Cement,Insulator,ceramic cement,False
+Ceramic Enamel,Insulator,ceramic enamel,False
+Ceramic Fibre,Insulator,ceramic fibre,False
+Ceramic Fibre Blanket,Insulator,ceramic fibre blanket,False
+Ceramic Fibre Board,Insulator,ceramic fibre board,False
+Ceramic Fibre Castable,Insulator,ceramic fibre castable,False
+Ceramic Fibre Cloth,Insulator,ceramic fibre cloth,False
+Ceramic Fibre Module,Insulator,ceramic fibre module,False
+Ceramic Fibre Paper,Insulator,ceramic fibre paper,False
+Ceramic Fibre Rope,Insulator,ceramic fibre rope,False
+Ceramic Fibre Sleeving,Insulator,ceramic fibre sleeving,False
+Ceramic Glaze,Insulator,ceramic glaze,False
+Ceramic Honeycomb Core,Insulator,ceramic honeycomb core,False
+Ceramic Insulation Bead,Insulator,ceramic insulation bead,False
+Ceramic Insulation Pad,Insulator,ceramic insulation pad,False
+Ceramic Insulation Sleeve,Insulator,ceramic insulation sleeve,False
+Ceramic Insulation Tube,Insulator,ceramic insulation tube,False
+Ceramic Matrix Composite,Insulator,ceramic matrix composite,False
+Ceramic Paper,Insulator,ceramic paper,False
+Ceramic Sheet,Insulator,ceramic sheet,False
+Ceramic Spacers,Insulator,ceramic spacers,False
+Ceramic Tile,Insulator,ceramic tile,False
+Ceramic Tube,Insulator,ceramic tube,False
+Ceramic Tubing,Insulator,ceramic tubing,False
+Ceramic Washers,Insulator,ceramic washers,False
+Ceramic Wool Blanket,Insulator,ceramic wool blanket,False
+Ceramic-Bonded Mica,Insulator,ceramic bonded mica,False
+Ceramic-Mica Composite,Insulator,ceramic mica composite,False
+Ceramic-Sealed Electrical Feedthrough,Insulator,ceramic sealed electrical feedthrough,False
+Cerium Oxide,Insulator,cerium oxide,False
+Cerium Oxide Powder,Insulator,cerium oxide powder,False
+Cerussite,Insulator,cerussite,False
+Chabazite,Insulator,chabazite,False
+Chamosite,Insulator,chamosite,False
+Chitin,Insulator,chitin,False
+Chitosan,Insulator,chitosan,False
+Chlorinated Polyethylene Rubber,Insulator,chlorinated polyethylene rubber,False
+Chlorinated Polypropylene,Insulator,chlorinated polypropylene,False
+Chlorinated Polyvinyl Chloride,Insulator,chlorinated polyvinyl chloride,False
+Chlorite,Insulator,chlorite,False
+Chloroprene Rubber,Insulator,chloroprene rubber,False
+Chlorosulfonated Polyethylene,Insulator,chlorosulfonated polyethylene,False
+Chrome Magnesite Brick,Insulator,chrome magnesite brick,False
+Chromium Carbide,Insulator,chromium carbide,False
+Chrysotile,Insulator,chrysotile,False
+Citric Acid,Insulator,citric acid,False
+Clinochlore,Insulator,clinochlore,False
+Clinoptilolite,Insulator,clinoptilolite,False
+Clintonite,Insulator,clintonite,False
+Cobalt Hydroxide,Insulator,cobalt hydroxide,False
+Coconut Oil,Insulator,coconut oil,False
+Coir Fibre Board,Insulator,coir fibre board,False
+Collagen,Insulator,collagen,False
+Contact Cement,Insulator,contact cement,False
+Copper Hydroxide,Insulator,copper hydroxide,False
+Cordierite,Insulator,cordierite,False
+Cordierite Ceramic,Insulator,cordierite ceramic,False
+Cordierite Insulation Tube,Insulator,cordierite insulation tube,False
+Cordierite Insulator,Insulator,cordierite insulator,False
+Cork,Insulator,cork,False
+Cork Gasket,Insulator,cork gasket,False
+Cork Insulation Board,Insulator,cork insulation board,False
+Cork Rubber Sheet,Insulator,cork rubber sheet,False
+Corkboard,Insulator,corkboard,False
+Corundum,Insulator,corundum,False
+Cotton Electrical Tape,Insulator,cotton electrical tape,False
+Cotton Fabric,Insulator,cotton fabric,False
+Cotton Fibre Insulation,Insulator,cotton fibre insulation,False
+Cotton Insulation Tape,Insulator,cotton insulation tape,False
+Cottonseed Oil,Insulator,cottonseed oil,False
+Crosslinked Polyethylene Foam,Insulator,crosslinked polyethylene foam,False
+Crosslinked Polyethylene Sheet,Insulator,crosslinked polyethylene sheet,False
+Cryolite,Insulator,cryolite,False
+Cryolite Glass,Insulator,cryolite glass,False
+Cubic Boron Nitride,Insulator,cubic boron nitride,False
+Cyanoacrylate Adhesive,Insulator,cyanoacrylate adhesive,False
+Dextran,Insulator,dextran,False
+Diallyl Phthalate Resin,Insulator,diallyl phthalate resin,False
+Diaspore,Insulator,diaspore,False
+Diatomaceous Earth,Insulator,diatomaceous earth,False
+Diatomaceous Earth Brick,Insulator,diatomaceous earth brick,False
+Diatomite,Insulator,diatomite,False
+Dickite,Insulator,dickite,False
+Dolomite,Insulator,dolomite,False
+Dolomite Brick,Insulator,dolomite brick,False
+Dolomite Mineral,Insulator,dolomite mineral,False
+Dry Andalusite,Insulator,dry andalusite,False
+Dry Anhydrite,Insulator,dry anhydrite,False
+Dry Apatite,Insulator,dry apatite,False
+Dry Aragonite,Insulator,dry aragonite,False
+Dry Ash Wood,Insulator,dry ash wood,False
+Dry Bamboo,Insulator,dry bamboo,False
+Dry Bamboo Fibre,Insulator,dry bamboo fibre,False
+Dry Basalt,Insulator,dry basalt,False
+Dry Bentonite,Insulator,dry bentonite,False
+Dry Beryl,Insulator,dry beryl,False
+Dry Birch,Insulator,dry birch,False
+Dry Brick,Insulator,dry brick,False
+Dry Calcite,Insulator,dry calcite,False
+Dry Cane,Insulator,dry cane,False
+Dry Cardboard,Insulator,dry cardboard,False
+Dry Cedar,Insulator,dry cedar,False
+Dry Cellulose,Insulator,dry cellulose,False
+Dry Cement Board,Insulator,dry cement board,False
+Dry Ceramic Tile,Insulator,dry ceramic tile,False
+Dry Clay,Insulator,dry clay,False
+Dry Coir,Insulator,dry coir,False
+Dry Concrete,Insulator,dry concrete,False
+Dry Cotton,Insulator,dry cotton,False
+Dry Cotton Fabric,Insulator,dry cotton fabric,False
+Dry Diatomite,Insulator,dry diatomite,False
+Dry Dolomite,Insulator,dry dolomite,False
+Dry Feldspar,Insulator,dry feldspar,False
+Dry Fibreboard,Insulator,dry fibreboard,False
+Dry Fluorite,Insulator,dry fluorite,False
+Dry Granite,Insulator,dry granite,False
+Dry Gypsum,Insulator,dry gypsum,False
+Dry Gypsum Board,Insulator,dry gypsum board,False
+Dry Halite,Insulator,dry halite,False
+Dry Hemp Fibre,Insulator,dry hemp fibre,False
+Dry Jute,Insulator,dry jute,False
+Dry Kaolin,Insulator,dry kaolin,False
+Dry Kyanite,Insulator,dry kyanite,False
+Dry Leather,Insulator,dry leather,False
+Dry Lepidolite,Insulator,dry lepidolite,False
+Dry Limestone,Insulator,dry limestone,False
+Dry MDF,Insulator,dry mdf,False
+Dry MDF Board,Insulator,dry mdf board,False
+Dry Magnesite,Insulator,dry magnesite,False
+Dry Maple,Insulator,dry maple,False
+Dry Marble,Insulator,dry marble,False
+Dry Nylon Fabric,Insulator,dry nylon fabric,False
+Dry Oak,Insulator,dry oak,False
+Dry Obsidian,Insulator,dry obsidian,False
+Dry Paper,Insulator,dry paper,False
+Dry Paperboard,Insulator,dry paperboard,False
+Dry Particle Board,Insulator,dry particle board,False
+Dry Petalite,Insulator,dry petalite,False
+Dry Pine,Insulator,dry pine,False
+Dry Plaster,Insulator,dry plaster,False
+Dry Plasterboard,Insulator,dry plasterboard,False
+Dry Plywood,Insulator,dry plywood,False
+Dry Polyester Fabric,Insulator,dry polyester fabric,False
+Dry Pumice,Insulator,dry pumice,False
+Dry Quartz Sand,Insulator,dry quartz sand,False
+Dry Rubberwood,Insulator,dry rubberwood,False
+Dry Sand,Insulator,dry sand,False
+Dry Sandstone,Insulator,dry sandstone,False
+Dry Sawdust,Insulator,dry sawdust,False
+Dry Selenite,Insulator,dry selenite,False
+Dry Silk,Insulator,dry silk,False
+Dry Sillimanite,Insulator,dry sillimanite,False
+Dry Slate,Insulator,dry slate,False
+Dry Soapstone,Insulator,dry soapstone,False
+Dry Spodumene,Insulator,dry spodumene,False
+Dry Straw,Insulator,dry straw,False
+Dry Talc,Insulator,dry talc,False
+Dry Teak,Insulator,dry teak,False
+Dry Tourmaline,Insulator,dry tourmaline,False
+Dry Wood,Insulator,dry wood,False
+Dry Wool,Insulator,dry wool,False
+Dry Zircon,Insulator,dry zircon,False
+Dysprosium Oxide,Insulator,dysprosium oxide,False
+ECTFE Insulation Film,Insulator,ectfe insulation film,False
+EPDM Foam Tape,Insulator,epdm foam tape,False
+EPDM Insulation Pad,Insulator,epdm insulation pad,False
+EPDM Insulation Sheet,Insulator,epdm insulation sheet,False
+EPDM Rubber Foam,Insulator,epdm rubber foam,False
+EPDM Rubber Gasket,Insulator,epdm rubber gasket,False
+EPDM Rubber Sheet,Insulator,epdm rubber sheet,False
+EPR Cable Insulation,Insulator,epr cable insulation,False
+ETFE,Insulator,etfe,False
+ETFE Insulation Film,Insulator,etfe insulation film,False
+EVA Foam Pad,Insulator,eva foam pad,False
+Ebonite,Insulator,ebonite,False
+Electrical Crepe Paper,Insulator,electrical crepe paper,False
+Electrical Glass,Insulator,electrical glass,False
+Electrical Insulating Varnish,Insulator,electrical insulating varnish,False
+Electrical Insulation Varnish,Insulator,electrical insulation varnish,False
+Electrical Mica Sheet,Insulator,electrical mica sheet,False
+Electrical PVC Tape,Insulator,electrical pvc tape,False
+Electrical Porcelain,Insulator,electrical porcelain,False
+Electrical Porcelain Tube,Insulator,electrical porcelain tube,False
+Electrical Potting Compound,Insulator,electrical potting compound,False
+Electrical Pressboard,Insulator,electrical pressboard,False
+Electrical Sealing Compound,Insulator,electrical sealing compound,False
+Epichlorohydrin Rubber,Insulator,epichlorohydrin rubber,False
+Epidote,Insulator,epidote,False
+Epoxidised Natural Rubber,Insulator,epoxidised natural rubber,False
+Epoxy Adhesive,Insulator,epoxy adhesive,False
+Epoxy Adhesive Film,Insulator,epoxy adhesive film,False
+Epoxy Conformal Coating,Insulator,epoxy conformal coating,False
+Epoxy Fibreglass Board,Insulator,epoxy fibreglass board,False
+Epoxy Glass Laminate,Insulator,epoxy glass laminate,False
+Epoxy Glass Laminate FR4,Insulator,epoxy glass laminate fr4,False
+Epoxy Glass Laminate G10,Insulator,epoxy glass laminate g10,False
+Epoxy Glass Laminate G11,Insulator,epoxy glass laminate g11,False
+Epoxy Insulating Varnish,Insulator,epoxy insulating varnish,False
+Epoxy Insulation Pad,Insulator,epoxy insulation pad,False
+Epoxy Insulation Rod,Insulator,epoxy insulation rod,False
+Epoxy Insulation Sheet,Insulator,epoxy insulation sheet,False
+Epoxy Laminate,Insulator,epoxy laminate,False
+Epoxy Moulding Compound,Insulator,epoxy moulding compound,False
+Epoxy Potting Compound,Insulator,epoxy potting compound,False
+Epoxy Potting Resin,Insulator,epoxy potting resin,False
+Epoxy Resin,Insulator,epoxy resin,False
+Epoxy Sheet,Insulator,epoxy sheet,False
+Erbium Oxide,Insulator,erbium oxide,False
+Ethyl Cellulose,Insulator,ethyl cellulose,False
+Ethylene Acrylic Acid,Insulator,ethylene acrylic acid,False
+Ethylene Acrylic Acid Copolymer,Insulator,ethylene acrylic acid copolymer,False
+Ethylene Chlorotrifluoroethylene Film,Insulator,ethylene chlorotrifluoroethylene film,False
+Ethylene Ethyl Acrylate,Insulator,ethylene ethyl acrylate,False
+Ethylene Ethyl Acrylate Copolymer,Insulator,ethylene ethyl acrylate copolymer,False
+Ethylene Glycol,Insulator,ethylene glycol,False
+Ethylene Methacrylic Acid,Insulator,ethylene methacrylic acid,False
+Ethylene Methacrylic Acid Copolymer,Insulator,ethylene methacrylic acid copolymer,False
+Ethylene Methyl Acrylate,Insulator,ethylene methyl acrylate,False
+Ethylene Methyl Acrylate Copolymer,Insulator,ethylene methyl acrylate copolymer,False
+Ethylene Propylene Diene Rubber,Insulator,ethylene propylene diene rubber,False
+Ethylene Propylene Rubber,Insulator,ethylene propylene rubber,False
+Ethylene Tetrafluoroethylene,Insulator,ethylene tetrafluoroethylene,False
+Ethylene Tetrafluoroethylene Film,Insulator,ethylene tetrafluoroethylene film,False
+Ethylene Tetrafluoroethylene Gasket,Insulator,ethylene tetrafluoroethylene gasket,False
+Ethylene Vinyl Acetate,Insulator,ethylene vinyl acetate,False
+Ethylene Vinyl Acetate Copolymer,Insulator,ethylene vinyl acetate copolymer,False
+Expanded Clay,Insulator,expanded clay,False
+Expanded Clay Aggregate,Insulator,expanded clay aggregate,False
+Expanded Cork,Insulator,expanded cork,False
+Expanded Cork Board,Insulator,expanded cork board,False
+Expanded Cork Sheet,Insulator,expanded cork sheet,False
+Expanded Perlite,Insulator,expanded perlite,False
+Expanded Polyethylene,Insulator,expanded polyethylene,False
+Expanded Polypropylene Foam,Insulator,expanded polypropylene foam,False
+Expanded Polystyrene,Insulator,expanded polystyrene,False
+Expanded Polystyrene Board,Insulator,expanded polystyrene board,False
+Expanded Polystyrene Foam,Insulator,expanded polystyrene foam,False
+Expanded Polyurethane,Insulator,expanded polyurethane,False
+Expanded Vermiculite,Insulator,expanded vermiculite,False
+Extruded Polystyrene,Insulator,extruded polystyrene,False
+Extruded Polystyrene Board,Insulator,extruded polystyrene board,False
+FEP,Insulator,fep,False
+FEP Insulation Film,Insulator,fep insulation film,False
+FR-4 Circuit Board Laminate,Insulator,fr 4 circuit board laminate,False
+Felt,Insulator,felt,False
+Fibre Cement Board,Insulator,fibre cement board,False
+Fibre Cement Sheet,Insulator,fibre cement sheet,False
+Fibre Gasket,Insulator,fibre gasket,False
+Fibre Reinforced Plastic,Insulator,fibre reinforced plastic,False
+Fibre Washers,Insulator,fibre washers,False
+Fibreboard,Insulator,fibreboard,False
+Fibreglass,Insulator,fibreglass,False
+Fibreglass Heat-Shrink Tube,Insulator,fibreglass heat shrink tube,False
+Fibreglass Insulation Pad,Insulator,fibreglass insulation pad,False
+Fibreglass Laminate,Insulator,fibreglass laminate,False
+Fibreglass Sheet,Insulator,fibreglass sheet,False
+Fibreglass Sleeving,Insulator,fibreglass sleeving,False
+Fibreglass Tube,Insulator,fibreglass tube,False
+Fibrin,Insulator,fibrin,False
+Firebrick,Insulator,firebrick,False
+Fireclay,Insulator,fireclay,False
+Fireclay Brick,Insulator,fireclay brick,False
+Fireclay Insulation Brick,Insulator,fireclay insulation brick,False
+Fish Paper,Insulator,fish paper,False
+Flax Fabric,Insulator,flax fabric,False
+Flax Fibre Insulation,Insulator,flax fibre insulation,False
+Fluorinated Ethylene Propylene,Insulator,fluorinated ethylene propylene,False
+Fluorinated Ethylene Propylene Film,Insulator,fluorinated ethylene propylene film,False
+Fluorinated Ethylene Propylene Gasket,Insulator,fluorinated ethylene propylene gasket,False
+Fluorite,Insulator,fluorite,False
+Fluorocarbon Rubber,Insulator,fluorocarbon rubber,False
+Fluoroelastomer,Insulator,fluoroelastomer,False
+Fluoroelastomer Gasket,Insulator,fluoroelastomer gasket,False
+Fluorophlogopite,Insulator,fluorophlogopite,False
+Fluorosilicone Insulation Sheet,Insulator,fluorosilicone insulation sheet,False
+Fluorosilicone Rubber,Insulator,fluorosilicone rubber,False
+Fluorosilicone Rubber Sheet,Insulator,fluorosilicone rubber sheet,False
+Foamed Glass Board,Insulator,foamed glass board,False
+Forsterite,Insulator,forsterite,False
+Forsterite Ceramic,Insulator,forsterite ceramic,False
+Fuchsite,Insulator,fuchsite,False
+Furan Resin,Insulator,furan resin,False
+Fused Alumina,Insulator,fused alumina,False
+Fused Magnesia,Insulator,fused magnesia,False
+Fused Magnesia Ceramic,Insulator,fused magnesia ceramic,False
+Fused Quartz Tube,Insulator,fused quartz tube,False
+Fused Silica,Insulator,fused silica,False
+Fused Silica Insulation Plate,Insulator,fused silica insulation plate,False
+Fused Silica Plate,Insulator,fused silica plate,False
+Fused Silica Tube,Insulator,fused silica tube,False
+Fused Zirconia,Insulator,fused zirconia,False
+G10 Fibreglass Sheet,Insulator,g10 fibreglass sheet,False
+Gadolinium Oxide,Insulator,gadolinium oxide,False
+Gelatin,Insulator,gelatin,False
+Gelatin Hydrolysate,Insulator,gelatin hydrolysate,False
+Gibbsite,Insulator,gibbsite,False
+Glass,Insulator,glass,False
+Glass Bead Insulator,Insulator,glass bead insulator,False
+Glass Ceramic,Insulator,glass ceramic,False
+Glass Ceramic Castable,Insulator,glass ceramic castable,False
+Glass Ceramic Cooktop,Insulator,glass ceramic cooktop,False
+Glass Cloth Electrical Tape,Insulator,glass cloth electrical tape,False
+Glass Epoxy,Insulator,glass epoxy,False
+Glass Fibre,Insulator,glass fibre,False
+Glass Fibre Cloth,Insulator,glass fibre cloth,False
+Glass Fibre Electrical Tape,Insulator,glass fibre electrical tape,False
+Glass Fibre Honeycomb Core,Insulator,glass fibre honeycomb core,False
+Glass Fibre Insulation Pad,Insulator,glass fibre insulation pad,False
+Glass Fibre Insulation Sleeve,Insulator,glass fibre insulation sleeve,False
+Glass Fibre Insulation Tape,Insulator,glass fibre insulation tape,False
+Glass Fibre Mat,Insulator,glass fibre mat,False
+Glass Fibre Paper,Insulator,glass fibre paper,False
+Glass Fibre Reinforced Epoxy Rod,Insulator,glass fibre reinforced epoxy rod,False
+Glass Fibre Reinforced Plastic,Insulator,glass fibre reinforced plastic,False
+Glass Fibre Reinforced Polymer,Insulator,glass fibre reinforced polymer,False
+Glass Fibre Sleeving,Insulator,glass fibre sleeving,False
+Glass Fibre Tape,Insulator,glass fibre tape,False
+Glass Fibre Tubing,Insulator,glass fibre tubing,False
+Glass Insulation Bead,Insulator,glass insulation bead,False
+Glass Insulators,Insulator,glass insulators,False
+Glass Reinforced Plastic,Insulator,glass reinforced plastic,False
+Glass Spacers,Insulator,glass spacers,False
+Glass Tubing,Insulator,glass tubing,False
+Glass Wool,Insulator,glass wool,False
+Glass Wool Blanket,Insulator,glass wool blanket,False
+Glass Wool Board,Insulator,glass wool board,False
+Glass-Bonded Alumina,Insulator,glass bonded alumina,False
+Glass-Bonded Mica,Insulator,glass bonded mica,False
+Glass-Bonded Silica,Insulator,glass bonded silica,False
+Glass-Bonded Zirconia,Insulator,glass bonded zirconia,False
+Glass-Cloth Tape,Insulator,glass cloth tape,False
+Glass-Mica Insulation Board,Insulator,glass mica insulation board,False
+Glass-Mica Laminate,Insulator,glass mica laminate,False
+Glass-Reinforced Epoxy,Insulator,glass reinforced epoxy,False
+Glass-Reinforced Epoxy Sheet,Insulator,glass reinforced epoxy sheet,False
+Glass-Reinforced Nylon,Insulator,glass reinforced nylon,False
+Glass-Reinforced Plastic Sheet,Insulator,glass reinforced plastic sheet,False
+Glass-Reinforced Polyester,Insulator,glass reinforced polyester,False
+Glass-Reinforced Polypropylene,Insulator,glass reinforced polypropylene,False
+Glass-Sealed Electrical Feedthrough,Insulator,glass sealed electrical feedthrough,False
+Glauconite,Insulator,glauconite,False
+Glazed Ceramic,Insulator,glazed ceramic,False
+Glucose,Insulator,glucose,False
+Glycerine,Insulator,glycerine,False
+Glycerol,Insulator,glycerol,False
+Gold Oxide,Insulator,gold oxide,False
+Granite,Insulator,granite,False
+Grossular,Insulator,grossular,False
+Guar Gum,Insulator,guar gum,False
+Gypsum,Insulator,gypsum,False
+Gypsum Board,Insulator,gypsum board,False
+Gypsum Mineral,Insulator,gypsum mineral,False
+HDPE Sheet,Insulator,hdpe sheet,False
+Hafnium Carbide,Insulator,hafnium carbide,False
+Hafnium Dioxide,Insulator,hafnium dioxide,False
+Hafnium Oxide,Insulator,hafnium oxide,True
+Halite,Insulator,halite,False
+Halloysite,Insulator,halloysite,False
+Hard Rubber,Insulator,hard rubber,False
+Hardboard,Insulator,hardboard,False
+Hauyne,Insulator,hauyne,False
+Heat-Resistant Cable Insulation,Insulator,heat resistant cable insulation,False
+Heat-Shrink Tubing,Insulator,heat shrink tubing,False
+Hectorite,Insulator,hectorite,False
+Hemp Fabric,Insulator,hemp fabric,False
+Hemp Fibre Insulation,Insulator,hemp fibre insulation,False
+Heulandite,Insulator,heulandite,False
+Hexagonal Boron Nitride,Insulator,hexagonal boron nitride,False
+High Alumina Brick,Insulator,high alumina brick,False
+High Density Fibreboard,Insulator,high density fibreboard,False
+High Impact Polystyrene,Insulator,high impact polystyrene,False
+High-Density Polyethylene,Insulator,high density polyethylene,False
+High-Temperature Gasket Sheet,Insulator,high temperature gasket sheet,False
+Hot Melt Adhesive,Insulator,hot melt adhesive,False
+Hydrogenated Nitrile Rubber,Insulator,hydrogenated nitrile rubber,False
+Hydroxyethyl Cellulose,Insulator,hydroxyethyl cellulose,False
+Hydroxyethyl Starch,Insulator,hydroxyethyl starch,False
+Hydroxypropyl Cellulose,Insulator,hydroxypropyl cellulose,False
+Hydroxypropyl Methylcellulose,Insulator,hydroxypropyl methylcellulose,False
+Illite,Insulator,illite,False
+Insulating Brick,Insulator,insulating brick,False
+Insulating Bushings,Insulator,insulating bushings,False
+Insulating Castable,Insulator,insulating castable,False
+Insulating Firebrick,Insulator,insulating firebrick,False
+Insulating Glass Unit,Insulator,insulating glass unit,False
+Insulating Grommets,Insulator,insulating grommets,False
+Insulating Paper Tube,Insulator,insulating paper tube,False
+Insulating Washers,Insulator,insulating washers,False
+Iridium Oxide,Insulator,iridium oxide,False
+Iron Hydroxide,Insulator,iron hydroxide,False
+Jute Fabric,Insulator,jute fabric,False
+Jute Fibre Board,Insulator,jute fibre board,False
+Kaolin,Insulator,kaolin,False
+Kaolinite,Insulator,kaolinite,False
+Kapton,Insulator,kapton,False
+Kapton Tape,Insulator,kapton tape,False
+Kenaf Fibre Board,Insulator,kenaf fibre board,False
+Keratin,Insulator,keratin,False
+Kevlar,Insulator,kevlar,False
+Kraft Insulation Paper,Insulator,kraft insulation paper,False
+Kyanite,Insulator,kyanite,False
+LDPE Sheet,Insulator,ldpe sheet,False
+Laminated Safety Glass,Insulator,laminated safety glass,False
+Laminated Veneer Lumber,Insulator,laminated veneer lumber,False
+Lanolin Wax,Insulator,lanolin wax,False
+Lanthanum Oxide,Insulator,lanthanum oxide,False
+Laumontite,Insulator,laumontite,False
+Lazurite,Insulator,lazurite,False
+Lead Crystal Glass,Insulator,lead crystal glass,False
+Lead Glass,Insulator,lead glass,False
+Lead Zirconate,Insulator,lead zirconate,False
+Lead Zirconate Titanate,Insulator,lead zirconate titanate,True
+Lead Zirconate Titanate Ceramic,Insulator,lead zirconate titanate ceramic,False
+Lepidolite,Insulator,lepidolite,False
+Lepidomelane,Insulator,lepidomelane,False
+Leucite,Insulator,leucite,False
+Lightweight Concrete,Insulator,lightweight concrete,False
+Limestone,Insulator,limestone,False
+Linen Fabric,Insulator,linen fabric,False
+Linoleum Sheet,Insulator,linoleum sheet,False
+Linseed Oil,Insulator,linseed oil,False
+Lithium Aluminosilicate Ceramic,Insulator,lithium aluminosilicate ceramic,False
+Lithium Aluminosilicate Glass,Insulator,lithium aluminosilicate glass,False
+Lithium Chloride,Insulator,lithium chloride,False
+Lithium Disilicate Glass Ceramic,Insulator,lithium disilicate glass ceramic,False
+Lithium Fluoride,Insulator,lithium fluoride,False
+Lithium Fluoride Crystal,Insulator,lithium fluoride crystal,False
+Lithium Hydroxide,Insulator,lithium hydroxide,False
+Lithium Iodide,Insulator,lithium iodide,False
+Lithium Iodide Crystal,Insulator,lithium iodide crystal,False
+Lithium Niobate,Insulator,lithium niobate,False
+Lithium Oxide,Insulator,lithium oxide,False
+Lithium Tantalate,Insulator,lithium tantalate,False
+Lizardite,Insulator,lizardite,False
+Locust Bean Gum,Insulator,locust bean gum,False
+Low-Density Polyethylene,Insulator,low density polyethylene,False
+Lutetium Oxide,Insulator,lutetium oxide,False
+Lyocell Fabric,Insulator,lyocell fabric,False
+Magnesia Brick,Insulator,magnesia brick,False
+Magnesia Castable,Insulator,magnesia castable,False
+Magnesia Ceramic,Insulator,magnesia ceramic,False
+Magnesia Insulation Brick,Insulator,magnesia insulation brick,False
+Magnesite,Insulator,magnesite,False
+Magnesium Aluminate,Insulator,magnesium aluminate,False
+Magnesium Aluminate Spinel,Insulator,magnesium aluminate spinel,False
+Magnesium Aluminium Spinel,Insulator,magnesium aluminium spinel,False
+Magnesium Bromide,Insulator,magnesium bromide,False
+Magnesium Carbonate,Insulator,magnesium carbonate,False
+Magnesium Chloride,Insulator,magnesium chloride,False
+Magnesium Chloride Crystal,Insulator,magnesium chloride crystal,False
+Magnesium Fluoride,Insulator,magnesium fluoride,False
+Magnesium Fluoride Crystal,Insulator,magnesium fluoride crystal,False
+Magnesium Hydroxide,Insulator,magnesium hydroxide,False
+Magnesium Iodide,Insulator,magnesium iodide,False
+Magnesium Nitrate,Insulator,magnesium nitrate,False
+Magnesium Oxide,Insulator,magnesium oxide,False
+Magnesium Oxide Board,Insulator,magnesium oxide board,False
+Magnesium Oxide Ceramic,Insulator,magnesium oxide ceramic,False
+Magnesium Oxide Powder,Insulator,magnesium oxide powder,False
+Magnesium Oxynitride,Insulator,magnesium oxynitride,False
+Magnesium Phosphate,Insulator,magnesium phosphate,False
+Magnesium Silicate,Insulator,magnesium silicate,False
+Magnesium Silicate Board,Insulator,magnesium silicate board,False
+Magnesium Sulphate,Insulator,magnesium sulphate,False
+Magnesium Titanate,Insulator,magnesium titanate,False
+Magnesium Zirconate,Insulator,magnesium zirconate,False
+Marble,Insulator,marble,False
+Margarite,Insulator,margarite,False
+Medium Density Fibreboard,Insulator,medium density fibreboard,False
+Melamine,Insulator,melamine,False
+Melamine Foam,Insulator,melamine foam,False
+Melamine Foam Board,Insulator,melamine foam board,False
+Melamine Foam Pad,Insulator,melamine foam pad,False
+Melamine Foam Sheet,Insulator,melamine foam sheet,False
+Melamine Formaldehyde Resin,Insulator,melamine formaldehyde resin,False
+Melamine Insulation Sheet,Insulator,melamine insulation sheet,False
+Melamine Laminate,Insulator,melamine laminate,False
+Melamine Resin,Insulator,melamine resin,False
+Melamine Resin Adhesive,Insulator,melamine resin adhesive,False
+Melamine Sheet,Insulator,melamine sheet,False
+Melamine Sponge,Insulator,melamine sponge,False
+Methyl Hydroxyethyl Cellulose,Insulator,methyl hydroxyethyl cellulose,False
+Methyl Methacrylate Acrylonitrile Butadiene Styrene,Insulator,methyl methacrylate acrylonitrile butadiene styrene,False
+Methylcellulose,Insulator,methylcellulose,False
+Mica,Insulator,mica,False
+Mica Bead Insulator,Insulator,mica bead insulator,False
+Mica Glass Tape,Insulator,mica glass tape,False
+Mica Insulation Bead,Insulator,mica insulation bead,False
+Mica Insulation Pad,Insulator,mica insulation pad,False
+Mica Insulation Paper,Insulator,mica insulation paper,False
+Mica Insulation Sheet,Insulator,mica insulation sheet,False
+Mica Insulation Tape,Insulator,mica insulation tape,False
+Mica Paper,Insulator,mica paper,False
+Mica Powder,Insulator,mica powder,False
+Mica Sheet,Insulator,mica sheet,False
+Mica Tape,Insulator,mica tape,False
+Mica Tubing,Insulator,mica tubing,False
+Mica-Glass Composite,Insulator,mica glass composite,False
+Mica-Glass Insulation Board,Insulator,mica glass insulation board,False
+Microcrystalline Cellulose,Insulator,microcrystalline cellulose,False
+Microcrystalline Wax,Insulator,microcrystalline wax,False
+Microfibre Fabric,Insulator,microfibre fabric,False
+Mineral Oil,Insulator,mineral oil,False
+Mineral Wool,Insulator,mineral wool,False
+Mineral-Insulated Cable,Insulator,mineral insulated cable,False
+Modal Fabric,Insulator,modal fabric,False
+Molybdenum Carbide,Insulator,molybdenum carbide,False
+Montan Wax,Insulator,montan wax,False
+Montmorillonite,Insulator,montmorillonite,False
+Montmorillonite Mineral,Insulator,montmorillonite mineral,False
+Mordenite,Insulator,mordenite,False
+Mullite Brick,Insulator,mullite brick,False
+Mullite Ceramic,Insulator,mullite ceramic,False
+Mullite Insulation Tube,Insulator,mullite insulation tube,False
+Muscovite,Insulator,muscovite,False
+Muscovite Sheet,Insulator,muscovite sheet,False
+Mycelium Composite,Insulator,mycelium composite,False
+Nacrite,Insulator,nacrite,False
+Natrolite,Insulator,natrolite,False
+Natural Cork,Insulator,natural cork,False
+Natural Latex,Insulator,natural latex,False
+Natural Latex Foam,Insulator,natural latex foam,False
+Natural Rubber,Insulator,natural rubber,False
+Natural Rubber Gasket,Insulator,natural rubber gasket,False
+Natural Rubber Insulation Sheet,Insulator,natural rubber insulation sheet,False
+Natural Rubber Sheet,Insulator,natural rubber sheet,False
+Neodymium Oxide,Insulator,neodymium oxide,False
+Neoprene,Insulator,neoprene,False
+Neoprene Foam,Insulator,neoprene foam,False
+Neoprene Foam Sheet,Insulator,neoprene foam sheet,False
+Neoprene Insulation Pad,Insulator,neoprene insulation pad,False
+Neoprene Insulation Sheet,Insulator,neoprene insulation sheet,False
+Neoprene Rubber,Insulator,neoprene rubber,False
+Neoprene Rubber Gasket,Insulator,neoprene rubber gasket,False
+Neoprene Rubber Sheet,Insulator,neoprene rubber sheet,False
+Nepheline,Insulator,nepheline,False
+Nickel Hydroxide,Insulator,nickel hydroxide,False
+Niobium Carbide,Insulator,niobium carbide,False
+Niobium Oxide,Insulator,niobium oxide,False
+Nitrile Butadiene Rubber,Insulator,nitrile butadiene rubber,False
+Nitrile Insulation Sheet,Insulator,nitrile insulation sheet,False
+Nitrile Rubber,Insulator,nitrile rubber,False
+Nitrile Rubber Gasket,Insulator,nitrile rubber gasket,False
+Nitrile Rubber Sheet,Insulator,nitrile rubber sheet,False
+Nitrocellulose Film,Insulator,nitrocellulose film,False
+Nomex,Insulator,nomex,False
+Nomex Honeycomb,Insulator,nomex honeycomb,False
+Nomex Honeycomb Core,Insulator,nomex honeycomb core,False
+Nomex Paper,Insulator,nomex paper,False
+Nontronite,Insulator,nontronite,False
+Nonwoven Fabric,Insulator,nonwoven fabric,False
+Nylon,Insulator,nylon,False
+Nylon Cable Tie,Insulator,nylon cable tie,False
+Nylon Fabric,Insulator,nylon fabric,False
+Nylon Insulation Rod,Insulator,nylon insulation rod,False
+Nylon Insulation Sheet,Insulator,nylon insulation sheet,False
+Nylon Insulation Tubing,Insulator,nylon insulation tubing,False
+Nylon Sheet,Insulator,nylon sheet,False
+Nylon Tubing,Insulator,nylon tubing,False
+Nylon Washers,Insulator,nylon washers,False
+Olive Oil,Insulator,olive oil,False
+Optical Crown Glass,Insulator,optical crown glass,False
+Optical Flint Glass,Insulator,optical flint glass,False
+Osmium Oxide,Insulator,osmium oxide,False
+Oxalic Acid,Insulator,oxalic acid,False
+Ozokerite Wax,Insulator,ozokerite wax,False
+PAI Sheet,Insulator,pai sheet,False
+PBT Sheet,Insulator,pbt sheet,False
+PEEK Insulation Film,Insulator,peek insulation film,False
+PEEK Sheet,Insulator,peek sheet,False
+PEI Insulation Film,Insulator,pei insulation film,False
+PES Insulation Film,Insulator,pes insulation film,False
+PET Sheet,Insulator,pet sheet,False
+PFA,Insulator,pfa,False
+PFA Insulation Film,Insulator,pfa insulation film,False
+POM Insulation Rod,Insulator,pom insulation rod,False
+POM Sheet,Insulator,pom sheet,False
+PP Sheet,Insulator,pp sheet,False
+PPO Insulation Film,Insulator,ppo insulation film,False
+PPS Insulation Film,Insulator,pps insulation film,False
+PSU Insulation Film,Insulator,psu insulation film,False
+PTFE,Insulator,ptfe,False
+PTFE Bead Insulator,Insulator,ptfe bead insulator,False
+PTFE Cable Insulation,Insulator,ptfe cable insulation,False
+PTFE Gasket,Insulator,ptfe gasket,False
+PTFE Insulation Film,Insulator,ptfe insulation film,False
+PTFE Insulation Rod,Insulator,ptfe insulation rod,False
+PTFE Insulation Sleeve,Insulator,ptfe insulation sleeve,False
+PTFE Insulation Tubing,Insulator,ptfe insulation tubing,False
+PTFE Sheet,Insulator,ptfe sheet,False
+PTFE Thread Seal Tape,Insulator,ptfe thread seal tape,False
+PTFE Tube,Insulator,ptfe tube,False
+PTFE Tubing,Insulator,ptfe tubing,False
+PTFE Washers,Insulator,ptfe washers,False
+PVC,Insulator,pvc,False
+PVC Cable Clip,Insulator,pvc cable clip,False
+PVC Cable Jacket,Insulator,pvc cable jacket,False
+PVC Electrical Tape,Insulator,pvc electrical tape,False
+PVC Foam,Insulator,pvc foam,False
+PVC Foam Board,Insulator,pvc foam board,False
+PVC Foam Pad,Insulator,pvc foam pad,False
+PVC Insulation Film,Insulator,pvc insulation film,False
+PVC Insulation Rod,Insulator,pvc insulation rod,False
+PVC Insulation Sheet,Insulator,pvc insulation sheet,False
+PVC Insulation Sleeve,Insulator,pvc insulation sleeve,False
+PVC Insulation Tubing,Insulator,pvc insulation tubing,False
+PVC Sandwich Core,Insulator,pvc sandwich core,False
+PVC Sheet,Insulator,pvc sheet,False
+PVC Tube,Insulator,pvc tube,False
+PVC Tubing,Insulator,pvc tubing,False
+PVDF,Insulator,pvdf,False
+PVDF Insulation Film,Insulator,pvdf insulation film,False
+Palladium Oxide,Insulator,palladium oxide,False
+Palygorskite,Insulator,palygorskite,False
+Paper,Insulator,paper,False
+Paper Electrical Tape,Insulator,paper electrical tape,False
+Paper Honeycomb Core,Insulator,paper honeycomb core,False
+Paper Laminate,Insulator,paper laminate,False
+Paper-Insulated Cable,Insulator,paper insulated cable,False
+Paperboard,Insulator,paperboard,False
+Paraffin Oil,Insulator,paraffin oil,False
+Paraffin Wax,Insulator,paraffin wax,False
+Paragonite,Insulator,paragonite,False
+Paraxylylene Coating,Insulator,paraxylylene coating,False
+Particleboard,Insulator,particleboard,False
+Parylene AF-4,Insulator,parylene af 4,False
+Parylene C,Insulator,parylene c,False
+Parylene D,Insulator,parylene d,False
+Parylene HT,Insulator,parylene ht,False
+Parylene N,Insulator,parylene n,False
+Peanut Oil,Insulator,peanut oil,False
+Pectin,Insulator,pectin,False
+Perfluoroalkoxy Film,Insulator,perfluoroalkoxy film,False
+Perfluoroalkoxy Gasket,Insulator,perfluoroalkoxy gasket,False
+Perfluoroalkoxy Polymer,Insulator,perfluoroalkoxy polymer,False
+Periclase,Insulator,periclase,False
+Perlite,Insulator,perlite,False
+Perlite Board,Insulator,perlite board,False
+Perlite Insulation Board,Insulator,perlite insulation board,False
+Petalite,Insulator,petalite,False
+Petroleum Jelly,Insulator,petroleum jelly,False
+Phenolic Adhesive Film,Insulator,phenolic adhesive film,False
+Phenolic Cotton Laminate,Insulator,phenolic cotton laminate,False
+Phenolic Foam,Insulator,phenolic foam,False
+Phenolic Foam Board,Insulator,phenolic foam board,False
+Phenolic Foam Pad,Insulator,phenolic foam pad,False
+Phenolic Foam Sheet,Insulator,phenolic foam sheet,False
+Phenolic Honeycomb,Insulator,phenolic honeycomb,False
+Phenolic Honeycomb Core,Insulator,phenolic honeycomb core,False
+Phenolic Insulation Foam,Insulator,phenolic insulation foam,False
+Phenolic Insulation Rod,Insulator,phenolic insulation rod,False
+Phenolic Insulation Sheet,Insulator,phenolic insulation sheet,False
+Phenolic Laminate,Insulator,phenolic laminate,False
+Phenolic Laminated Sheet,Insulator,phenolic laminated sheet,False
+Phenolic Moulding Compound,Insulator,phenolic moulding compound,False
+Phenolic Paper Laminate,Insulator,phenolic paper laminate,False
+Phenolic Resin,Insulator,phenolic resin,False
+Phenolic Sheet,Insulator,phenolic sheet,False
+Phillipsite,Insulator,phillipsite,False
+Phlogopite,Insulator,phlogopite,False
+Phlogopite Sheet,Insulator,phlogopite sheet,False
+Plastic,Insulator,plastic,False
+Platinum Oxide,Insulator,platinum oxide,False
+Plywood,Insulator,plywood,False
+Polyacetal,Insulator,polyacetal,False
+Polyacrylamide,Insulator,polyacrylamide,False
+Polyacrylate Resin,Insulator,polyacrylate resin,False
+Polyacrylic Acid,Insulator,polyacrylic acid,False
+Polyacrylonitrile,Insulator,polyacrylonitrile,False
+Polyamide 1010,Insulator,polyamide 1010,False
+Polyamide 11,Insulator,polyamide 11,False
+Polyamide 12,Insulator,polyamide 12,False
+Polyamide 1212,Insulator,polyamide 1212,False
+Polyamide 46,Insulator,polyamide 46,False
+Polyamide 6,Insulator,polyamide 6,False
+Polyamide 610,Insulator,polyamide 610,False
+Polyamide 612,Insulator,polyamide 612,False
+Polyamide 66,Insulator,polyamide 66,False
+Polyamide 66/6 Copolymer,Insulator,polyamide 66 6 copolymer,False
+Polyamide 6T,Insulator,polyamide 6t,False
+Polyamide 9T,Insulator,polyamide 9t,False
+Polyamide Cable Clip,Insulator,polyamide cable clip,False
+Polyamide Elastomer Sheet,Insulator,polyamide elastomer sheet,False
+Polyamide Fibre,Insulator,polyamide fibre,False
+Polyamide Imide,Insulator,polyamide imide,False
+Polyamide MXD6,Insulator,polyamide mxd6,False
+Polyamide-Imide Film,Insulator,polyamide imide film,False
+Polyamide-Imide Resin,Insulator,polyamide imide resin,False
+Polyarylate,Insulator,polyarylate,False
+Polyarylate Sheet,Insulator,polyarylate sheet,False
+Polyaryletherketone Resin,Insulator,polyaryletherketone resin,False
+Polybenzimidazole,Insulator,polybenzimidazole,False
+Polybenzimidazole Resin,Insulator,polybenzimidazole resin,False
+Polybenzimidazole Sheet,Insulator,polybenzimidazole sheet,False
+Polybenzoxazole,Insulator,polybenzoxazole,False
+Polybutadiene,Insulator,polybutadiene,False
+Polybutyl Acrylate,Insulator,polybutyl acrylate,False
+Polybutylene Adipate Terephthalate,Insulator,polybutylene adipate terephthalate,False
+Polybutylene Naphthalate,Insulator,polybutylene naphthalate,False
+Polybutylene Succinate,Insulator,polybutylene succinate,False
+Polybutylene Terephthalate,Insulator,polybutylene terephthalate,False
+Polybutylene Terephthalate Resin,Insulator,polybutylene terephthalate resin,False
+Polycaprolactone,Insulator,polycaprolactone,False
+Polycarbonate,Insulator,polycarbonate,False
+Polycarbonate Film,Insulator,polycarbonate film,False
+Polycarbonate Insulation Film,Insulator,polycarbonate insulation film,False
+Polycarbonate Insulation Rod,Insulator,polycarbonate insulation rod,False
+Polycarbonate Resin,Insulator,polycarbonate resin,False
+Polycarbonate Tubing,Insulator,polycarbonate tubing,False
+Polychlorotrifluoroethylene Film,Insulator,polychlorotrifluoroethylene film,False
+Polychlorotrifluoroethylene Sheet,Insulator,polychlorotrifluoroethylene sheet,False
+Polycyclohexylene Dimethylene Terephthalate,Insulator,polycyclohexylene dimethylene terephthalate,False
+Polyester Braided Sleeve,Insulator,polyester braided sleeve,False
+Polyester Elastomer Sheet,Insulator,polyester elastomer sheet,False
+Polyester Electrical Tape,Insulator,polyester electrical tape,False
+Polyester Fabric,Insulator,polyester fabric,False
+Polyester Fibre,Insulator,polyester fibre,False
+Polyester Film,Insulator,polyester film,False
+Polyester Glass Laminate,Insulator,polyester glass laminate,False
+Polyester Insulating Varnish,Insulator,polyester insulating varnish,False
+Polyester Insulation Film,Insulator,polyester insulation film,False
+Polyester Insulation Tape,Insulator,polyester insulation tape,False
+Polyester Resin,Insulator,polyester resin,False
+Polyether Block Amide Sheet,Insulator,polyether block amide sheet,False
+Polyether Ether Ketone,Insulator,polyether ether ketone,False
+Polyether Ketone,Insulator,polyether ketone,False
+Polyether Sulfone,Insulator,polyether sulfone,False
+Polyetherimide,Insulator,polyetherimide,False
+Polyetherimide Film,Insulator,polyetherimide film,False
+Polyetherimide Resin,Insulator,polyetherimide resin,False
+Polyetherimide Sheet,Insulator,polyetherimide sheet,False
+Polyetherketoneketone,Insulator,polyetherketoneketone,False
+Polyetherketoneketone Resin,Insulator,polyetherketoneketone resin,False
+Polyetherketoneketone Sheet,Insulator,polyetherketoneketone sheet,False
+Polyethersulfone,Insulator,polyethersulfone,False
+Polyethersulfone Film,Insulator,polyethersulfone film,False
+Polyethersulfone Resin,Insulator,polyethersulfone resin,False
+Polyethyl Acrylate,Insulator,polyethyl acrylate,False
+Polyethylene,Insulator,polyethylene,False
+Polyethylene Bubble Wrap,Insulator,polyethylene bubble wrap,False
+Polyethylene Cable Clip,Insulator,polyethylene cable clip,False
+Polyethylene Cable Jacket,Insulator,polyethylene cable jacket,False
+Polyethylene Chlorinated,Insulator,polyethylene chlorinated,False
+Polyethylene Chlorinated Film,Insulator,polyethylene chlorinated film,False
+Polyethylene Chlorinated Resin,Insulator,polyethylene chlorinated resin,False
+Polyethylene Chlorotrifluoroethylene,Insulator,polyethylene chlorotrifluoroethylene,False
+Polyethylene Fibre,Insulator,polyethylene fibre,False
+Polyethylene Film,Insulator,polyethylene film,False
+Polyethylene Foam,Insulator,polyethylene foam,False
+Polyethylene Foam Board,Insulator,polyethylene foam board,False
+Polyethylene Foam Pad,Insulator,polyethylene foam pad,False
+Polyethylene Foam Sheet,Insulator,polyethylene foam sheet,False
+Polyethylene Foam Tape,Insulator,polyethylene foam tape,False
+Polyethylene Furanoate,Insulator,polyethylene furanoate,False
+Polyethylene Glycol,Insulator,polyethylene glycol,False
+Polyethylene Insulation Film,Insulator,polyethylene insulation film,False
+Polyethylene Insulation Rod,Insulator,polyethylene insulation rod,False
+Polyethylene Insulation Tubing,Insulator,polyethylene insulation tubing,False
+Polyethylene Naphthalate,Insulator,polyethylene naphthalate,False
+Polyethylene Oxide,Insulator,polyethylene oxide,False
+Polyethylene Sandwich Core,Insulator,polyethylene sandwich core,False
+Polyethylene Sheet,Insulator,polyethylene sheet,False
+Polyethylene Terephthalate,Insulator,polyethylene terephthalate,False
+Polyethylene Terephthalate Fibre,Insulator,polyethylene terephthalate fibre,False
+Polyethylene Terephthalate Film,Insulator,polyethylene terephthalate film,False
+Polyethylene Terephthalate Foam,Insulator,polyethylene terephthalate foam,False
+Polyethylene Terephthalate Resin,Insulator,polyethylene terephthalate resin,False
+Polyethylene Tubing,Insulator,polyethylene tubing,False
+Polyethylene Vinyl Acetate Foam,Insulator,polyethylene vinyl acetate foam,False
+Polyethylene Wax,Insulator,polyethylene wax,False
+Polyethylene-Butene Copolymer,Insulator,polyethylene butene copolymer,False
+Polyethylene-Hexene Copolymer,Insulator,polyethylene hexene copolymer,False
+Polyethylene-Octene Copolymer,Insulator,polyethylene octene copolymer,False
+Polyethylene-Polypropylene Copolymer,Insulator,polyethylene polypropylene copolymer,False
+Polyethylene-Propylene-Diene Rubber,Insulator,polyethylene propylene diene rubber,False
+Polyethyleneimine,Insulator,polyethyleneimine,False
+Polyglycolic Acid,Insulator,polyglycolic acid,False
+Polyhydroxyalkanoate,Insulator,polyhydroxyalkanoate,False
+Polyhydroxybutyrate,Insulator,polyhydroxybutyrate,False
+Polyhydroxybutyrate-Co-Valerate,Insulator,polyhydroxybutyrate co valerate,False
+Polyimide,Insulator,polyimide,False
+Polyimide Adhesive Film,Insulator,polyimide adhesive film,False
+Polyimide Adhesive Tape,Insulator,polyimide adhesive tape,False
+Polyimide Circuit Film,Insulator,polyimide circuit film,False
+Polyimide Conformal Coating,Insulator,polyimide conformal coating,False
+Polyimide Electrical Tape,Insulator,polyimide electrical tape,False
+Polyimide Film,Insulator,polyimide film,False
+Polyimide Foam,Insulator,polyimide foam,False
+Polyimide Foam Board,Insulator,polyimide foam board,False
+Polyimide Foam Pad,Insulator,polyimide foam pad,False
+Polyimide Glass Laminate,Insulator,polyimide glass laminate,False
+Polyimide Heat-Shrink Tube,Insulator,polyimide heat shrink tube,False
+Polyimide Honeycomb,Insulator,polyimide honeycomb,False
+Polyimide Insulating Varnish,Insulator,polyimide insulating varnish,False
+Polyimide Insulation Film,Insulator,polyimide insulation film,False
+Polyimide Resin,Insulator,polyimide resin,False
+Polyimide Sheet,Insulator,polyimide sheet,False
+Polyimide Tape,Insulator,polyimide tape,False
+Polyimide Varnish,Insulator,polyimide varnish,False
+Polyisobutylene,Insulator,polyisobutylene,False
+Polyisocyanurate Foam,Insulator,polyisocyanurate foam,False
+Polyisocyanurate Foam Board,Insulator,polyisocyanurate foam board,False
+Polyisoprene,Insulator,polyisoprene,False
+Polylactic Acid,Insulator,polylactic acid,False
+Polylactic-Co-Glycolic Acid,Insulator,polylactic co glycolic acid,False
+Polymer Insulators,Insulator,polymer insulators,False
+Polymer Spacers,Insulator,polymer spacers,False
+Polymethyl Acrylate,Insulator,polymethyl acrylate,False
+Polymethyl Methacrylate,Insulator,polymethyl methacrylate,False
+Polyolefin Elastomer Sheet,Insulator,polyolefin elastomer sheet,False
+Polyolefin Heat-Shrink Tube,Insulator,polyolefin heat shrink tube,False
+Polyoxadiazole,Insulator,polyoxadiazole,False
+Polyoxymethylene,Insulator,polyoxymethylene,False
+Polyoxymethylene Copolymer,Insulator,polyoxymethylene copolymer,False
+Polyoxymethylene Sheet,Insulator,polyoxymethylene sheet,False
+Polyparaphenylene,Insulator,polyparaphenylene,False
+Polyphenylene Ether,Insulator,polyphenylene ether,False
+Polyphenylene Oxide,Insulator,polyphenylene oxide,False
+Polyphenylene Oxide Resin,Insulator,polyphenylene oxide resin,False
+Polyphenylene Sulfide,Insulator,polyphenylene sulfide,False
+Polyphenylene Sulphide,Insulator,polyphenylene sulphide,False
+Polyphenylene Sulphide Sheet,Insulator,polyphenylene sulphide sheet,False
+Polyphenylsulfone,Insulator,polyphenylsulfone,False
+Polyphenylsulfone Resin,Insulator,polyphenylsulfone resin,False
+Polyphenylsulfone Sheet,Insulator,polyphenylsulfone sheet,False
+Polypropylene,Insulator,polypropylene,False
+Polypropylene Cable Tie,Insulator,polypropylene cable tie,False
+Polypropylene Copolymer,Insulator,polypropylene copolymer,False
+Polypropylene Ethylene Foam,Insulator,polypropylene ethylene foam,False
+Polypropylene Fabric,Insulator,polypropylene fabric,False
+Polypropylene Fibre,Insulator,polypropylene fibre,False
+Polypropylene Fibreboard,Insulator,polypropylene fibreboard,False
+Polypropylene Film,Insulator,polypropylene film,False
+Polypropylene Foam,Insulator,polypropylene foam,False
+Polypropylene Foam Board,Insulator,polypropylene foam board,False
+Polypropylene Glycol,Insulator,polypropylene glycol,False
+Polypropylene Homopolymer,Insulator,polypropylene homopolymer,False
+Polypropylene Honeycomb,Insulator,polypropylene honeycomb,False
+Polypropylene Honeycomb Core,Insulator,polypropylene honeycomb core,False
+Polypropylene Insulation Film,Insulator,polypropylene insulation film,False
+Polypropylene Insulation Rod,Insulator,polypropylene insulation rod,False
+Polypropylene Insulation Tape,Insulator,polypropylene insulation tape,False
+Polypropylene Insulation Tubing,Insulator,polypropylene insulation tubing,False
+Polypropylene Oxide,Insulator,polypropylene oxide,False
+Polypropylene Sheet,Insulator,polypropylene sheet,False
+Polypropylene Tubing,Insulator,polypropylene tubing,False
+Polypropylene Wax,Insulator,polypropylene wax,False
+Polypropylene-Butene Copolymer,Insulator,polypropylene butene copolymer,False
+Polypropylene-Ethylene Copolymer,Insulator,polypropylene ethylene copolymer,False
+Polypropylene-Hexene Copolymer,Insulator,polypropylene hexene copolymer,False
+Polypropylene-Octene Copolymer,Insulator,polypropylene octene copolymer,False
+Polystyrene,Insulator,polystyrene,False
+Polystyrene Film,Insulator,polystyrene film,False
+Polystyrene Foam,Insulator,polystyrene foam,False
+Polysulfone,Insulator,polysulfone,False
+Polysulfone Sheet,Insulator,polysulfone sheet,False
+Polytetrafluoroethylene,Insulator,polytetrafluoroethylene,False
+Polytetrafluoroethylene Gasket,Insulator,polytetrafluoroethylene gasket,False
+Polythene Foam,Insulator,polythene foam,False
+Polytrimethylene Terephthalate,Insulator,polytrimethylene terephthalate,False
+Polyurethane,Insulator,polyurethane,False
+Polyurethane Adhesive Film,Insulator,polyurethane adhesive film,False
+Polyurethane Casting Resin,Insulator,polyurethane casting resin,False
+Polyurethane Conformal Coating,Insulator,polyurethane conformal coating,False
+Polyurethane Elastomer Sheet,Insulator,polyurethane elastomer sheet,False
+Polyurethane Fibre,Insulator,polyurethane fibre,False
+Polyurethane Film,Insulator,polyurethane film,False
+Polyurethane Foam,Insulator,polyurethane foam,False
+Polyurethane Foam Sheet,Insulator,polyurethane foam sheet,False
+Polyurethane Insulation Pad,Insulator,polyurethane insulation pad,False
+Polyurethane Insulation Tubing,Insulator,polyurethane insulation tubing,False
+Polyurethane Potting Compound,Insulator,polyurethane potting compound,False
+Polyurethane Rubber Foam,Insulator,polyurethane rubber foam,False
+Polyurethane Sandwich Core,Insulator,polyurethane sandwich core,False
+Polyurethane Sealant,Insulator,polyurethane sealant,False
+Polyurethane Sponge,Insulator,polyurethane sponge,False
+Polyurethane Tube,Insulator,polyurethane tube,False
+Polyurethane Tubing,Insulator,polyurethane tubing,False
+Polyvinyl Acetal,Insulator,polyvinyl acetal,False
+Polyvinyl Acetate,Insulator,polyvinyl acetate,False
+Polyvinyl Acetate Copolymer,Insulator,polyvinyl acetate copolymer,False
+Polyvinyl Acetate Emulsion,Insulator,polyvinyl acetate emulsion,False
+Polyvinyl Acetate Resin,Insulator,polyvinyl acetate resin,False
+Polyvinyl Alcohol,Insulator,polyvinyl alcohol,False
+Polyvinyl Alcohol Acetal,Insulator,polyvinyl alcohol acetal,False
+Polyvinyl Alcohol Butyral,Insulator,polyvinyl alcohol butyral,False
+Polyvinyl Alcohol Film,Insulator,polyvinyl alcohol film,False
+Polyvinyl Alcohol Foam,Insulator,polyvinyl alcohol foam,False
+Polyvinyl Alcohol Resin,Insulator,polyvinyl alcohol resin,False
+Polyvinyl Alcohol-Polyethylene Copolymer,Insulator,polyvinyl alcohol polyethylene copolymer,False
+Polyvinyl Borate,Insulator,polyvinyl borate,False
+Polyvinyl Butyral,Insulator,polyvinyl butyral,False
+Polyvinyl Butyral Acetal,Insulator,polyvinyl butyral acetal,False
+Polyvinyl Butyral Copolymer,Insulator,polyvinyl butyral copolymer,False
+Polyvinyl Butyral Film,Insulator,polyvinyl butyral film,False
+Polyvinyl Butyral Resin,Insulator,polyvinyl butyral resin,False
+Polyvinyl Butyral Sheet,Insulator,polyvinyl butyral sheet,False
+Polyvinyl Caprolactam,Insulator,polyvinyl caprolactam,False
+Polyvinyl Carbamate,Insulator,polyvinyl carbamate,False
+Polyvinyl Carbodiimide,Insulator,polyvinyl carbodiimide,False
+Polyvinyl Chloride,Insulator,polyvinyl chloride,False
+Polyvinyl Chloride Flooring,Insulator,polyvinyl chloride flooring,False
+Polyvinyl Chloride Foam,Insulator,polyvinyl chloride foam,False
+Polyvinyl Chloride Resin,Insulator,polyvinyl chloride resin,False
+Polyvinyl Chloride Sheet,Insulator,polyvinyl chloride sheet,False
+Polyvinyl Ether,Insulator,polyvinyl ether,False
+Polyvinyl Ethyl Ether,Insulator,polyvinyl ethyl ether,False
+Polyvinyl Fluoride,Insulator,polyvinyl fluoride,False
+Polyvinyl Fluoride Film,Insulator,polyvinyl fluoride film,False
+Polyvinyl Fluoride Sheet,Insulator,polyvinyl fluoride sheet,False
+Polyvinyl Formal,Insulator,polyvinyl formal,False
+Polyvinyl Formal Acetal,Insulator,polyvinyl formal acetal,False
+Polyvinyl Formal Film,Insulator,polyvinyl formal film,False
+Polyvinyl Formal Resin,Insulator,polyvinyl formal resin,False
+Polyvinyl Imidazole,Insulator,polyvinyl imidazole,False
+Polyvinyl Imide,Insulator,polyvinyl imide,False
+Polyvinyl Ketone,Insulator,polyvinyl ketone,False
+Polyvinyl Methyl Ether,Insulator,polyvinyl methyl ether,False
+Polyvinyl Oxazolidone,Insulator,polyvinyl oxazolidone,False
+Polyvinyl Oxazoline,Insulator,polyvinyl oxazoline,False
+Polyvinyl Phosphate,Insulator,polyvinyl phosphate,False
+Polyvinyl Phosphonate,Insulator,polyvinyl phosphonate,False
+Polyvinyl Pyridine,Insulator,polyvinyl pyridine,False
+Polyvinyl Pyrrolidone,Insulator,polyvinyl pyrrolidone,False
+Polyvinyl Pyrrolidone-Vinyl Acetate Copolymer,Insulator,polyvinyl pyrrolidone vinyl acetate copolymer,False
+Polyvinyl Siloxane,Insulator,polyvinyl siloxane,False
+Polyvinyl Sulfonate,Insulator,polyvinyl sulfonate,False
+Polyvinyl Sulphate,Insulator,polyvinyl sulphate,False
+Polyvinyl Sulphone,Insulator,polyvinyl sulphone,False
+Polyvinyl Tetrazole,Insulator,polyvinyl tetrazole,False
+Polyvinyl Thiazole,Insulator,polyvinyl thiazole,False
+Polyvinyl Triazole,Insulator,polyvinyl triazole,False
+Polyvinylidene Chloride,Insulator,polyvinylidene chloride,False
+Polyvinylidene Chloride Copolymer,Insulator,polyvinylidene chloride copolymer,False
+Polyvinylidene Chloride Film,Insulator,polyvinylidene chloride film,False
+Polyvinylidene Chloride Resin,Insulator,polyvinylidene chloride resin,False
+Polyvinylidene Fluoride,Insulator,polyvinylidene fluoride,False
+Polyvinylidene Fluoride Copolymer,Insulator,polyvinylidene fluoride copolymer,False
+Polyvinylidene Fluoride Film,Insulator,polyvinylidene fluoride film,False
+Polyvinylpyrrolidone,Insulator,polyvinylpyrrolidone,False
+Porcelain,Insulator,porcelain,False
+Porcelain Bushings,Insulator,porcelain bushings,False
+Porcelain Enamel,Insulator,porcelain enamel,False
+Porcelain Tile,Insulator,porcelain tile,False
+Porcelain Tubing,Insulator,porcelain tubing,False
+Portland Cement,Insulator,portland cement,False
+Potassium Bicarbonate,Insulator,potassium bicarbonate,False
+Potassium Bromide,Insulator,potassium bromide,False
+Potassium Bromide Crystal,Insulator,potassium bromide crystal,False
+Potassium Carbonate,Insulator,potassium carbonate,False
+Potassium Chloride,Insulator,potassium chloride,False
+Potassium Chloride Crystal,Insulator,potassium chloride crystal,False
+Potassium Fluoride,Insulator,potassium fluoride,False
+Potassium Fluoride Crystal,Insulator,potassium fluoride crystal,False
+Potassium Hydroxide,Insulator,potassium hydroxide,False
+Potassium Iodide,Insulator,potassium iodide,False
+Potassium Iodide Crystal,Insulator,potassium iodide crystal,False
+Potassium Nitrate,Insulator,potassium nitrate,False
+Potassium Oxide,Insulator,potassium oxide,False
+Potassium Phosphate,Insulator,potassium phosphate,False
+Potassium Silicate,Insulator,potassium silicate,False
+Potassium Silicate Glass,Insulator,potassium silicate glass,False
+Potassium Sulphate,Insulator,potassium sulphate,False
+Prehnite,Insulator,prehnite,False
+Propylene Glycol,Insulator,propylene glycol,False
+Pullulan,Insulator,pullulan,False
+Pumice,Insulator,pumice,False
+Pyrope,Insulator,pyrope,False
+Pyrophyllite,Insulator,pyrophyllite,False
+Pyrophyllite Mineral,Insulator,pyrophyllite mineral,False
+Quartz,Insulator,quartz,False
+Quartz Crystal Plate,Insulator,quartz crystal plate,False
+Quartz Fibre Composite,Insulator,quartz fibre composite,False
+Quartz Glass,Insulator,quartz glass,False
+Quartz Insulation Plate,Insulator,quartz insulation plate,False
+Quartz Insulation Tube,Insulator,quartz insulation tube,False
+Quartz Tubing,Insulator,quartz tubing,False
+Ramie Fabric,Insulator,ramie fabric,False
+Rayon Fabric,Insulator,rayon fabric,False
+Rayon Fibre,Insulator,rayon fibre,False
+Recycled Paper Insulation,Insulator,recycled paper insulation,False
+Refractory Brick,Insulator,refractory brick,False
+Refractory Cement,Insulator,refractory cement,False
+Refractory Ceramic Fibre Board,Insulator,refractory ceramic fibre board,False
+Refractory Mortar,Insulator,refractory mortar,False
+Rhenium Oxide,Insulator,rhenium oxide,False
+Rhodium Oxide,Insulator,rhodium oxide,False
+Rhodochrosite,Insulator,rhodochrosite,False
+Rice Bran Wax,Insulator,rice bran wax,False
+Rock Wool,Insulator,rock wool,False
+Rock Wool Blanket,Insulator,rock wool blanket,False
+Rock Wool Board,Insulator,rock wool board,False
+Rockwool,Insulator,rockwool,False
+Rosin,Insulator,rosin,False
+Rubber,Insulator,rubber,False
+Rubber Cement,Insulator,rubber cement,False
+Rubber Electrical Tape,Insulator,rubber electrical tape,False
+Rubber Gasket,Insulator,rubber gasket,False
+Rubber Grommets,Insulator,rubber grommets,False
+Rubber Insulation Pad,Insulator,rubber insulation pad,False
+Rubber Insulation Tape,Insulator,rubber insulation tape,False
+Rubber Sheet,Insulator,rubber sheet,False
+Rubber-Cork Composite Sheet,Insulator,rubber cork composite sheet,False
+Rubidium Oxide,Insulator,rubidium oxide,False
+Ruthenium Oxide,Insulator,ruthenium oxide,False
+Samarium Oxide,Insulator,samarium oxide,False
+Sandstone,Insulator,sandstone,False
+Saponite,Insulator,saponite,False
+Sapphire Glass,Insulator,sapphire glass,False
+Scandium Oxide,Insulator,scandium oxide,False
+Self-Amalgamating Rubber Tape,Insulator,self amalgamating rubber tape,False
+Sepiolite,Insulator,sepiolite,False
+Sericite,Insulator,sericite,False
+Shale,Insulator,shale,False
+Sheep Wool Insulation,Insulator,sheep wool insulation,False
+Shellac,Insulator,shellac,False
+Shellac Insulating Varnish,Insulator,shellac insulating varnish,False
+Siderite,Insulator,siderite,False
+Silica Aerogel,Insulator,silica aerogel,False
+Silica Aerogel Blanket,Insulator,silica aerogel blanket,False
+Silica Brick,Insulator,silica brick,False
+Silica Castable,Insulator,silica castable,False
+Silica Fibre,Insulator,silica fibre,False
+Silica Fibre Paper,Insulator,silica fibre paper,False
+Silica Insulation Brick,Insulator,silica insulation brick,False
+Silica Insulation Paper,Insulator,silica insulation paper,False
+Silica-Alumina Ceramic,Insulator,silica alumina ceramic,False
+Silicic Acid,Insulator,silicic acid,False
+Silicon Carbide Ceramic,Insulator,silicon carbide ceramic,False
+Silicon Carbide Insulating Grade,Insulator,silicon carbide insulating grade,False
+Silicon Dioxide,Insulator,silicon dioxide,False
+Silicon Nitride Ceramic,Insulator,silicon nitride ceramic,False
+Silicon Nitride Insulation Plate,Insulator,silicon nitride insulation plate,False
+Silicon Oxide Ceramic,Insulator,silicon oxide ceramic,False
+Silicon Oxynitride,Insulator,silicon oxynitride,False
+Silicone Adhesive Film,Insulator,silicone adhesive film,False
+Silicone Cable Clip,Insulator,silicone cable clip,False
+Silicone Cable Insulation,Insulator,silicone cable insulation,False
+Silicone Casting Resin,Insulator,silicone casting resin,False
+Silicone Coated Glass Fabric,Insulator,silicone coated glass fabric,False
+Silicone Conformal Coating,Insulator,silicone conformal coating,False
+Silicone Elastomer,Insulator,silicone elastomer,False
+Silicone Fibreglass Sleeving,Insulator,silicone fibreglass sleeving,False
+Silicone Foam,Insulator,silicone foam,False
+Silicone Foam Pad,Insulator,silicone foam pad,False
+Silicone Foam Tape,Insulator,silicone foam tape,False
+Silicone Gasket,Insulator,silicone gasket,False
+Silicone Gel,Insulator,silicone gel,False
+Silicone Glass Laminate,Insulator,silicone glass laminate,False
+Silicone Insulating Varnish,Insulator,silicone insulating varnish,False
+Silicone Insulation Pad,Insulator,silicone insulation pad,False
+Silicone Insulation Sheet,Insulator,silicone insulation sheet,False
+Silicone Insulation Sleeve,Insulator,silicone insulation sleeve,False
+Silicone Oil,Insulator,silicone oil,False
+Silicone Potting Compound,Insulator,silicone potting compound,False
+Silicone Potting Gel,Insulator,silicone potting gel,False
+Silicone Resin,Insulator,silicone resin,False
+Silicone Rubber,Insulator,silicone rubber,False
+Silicone Rubber Gasket,Insulator,silicone rubber gasket,False
+Silicone Rubber Insulation Sheet,Insulator,silicone rubber insulation sheet,False
+Silicone Rubber Sheet,Insulator,silicone rubber sheet,False
+Silicone Rubber Tubing,Insulator,silicone rubber tubing,False
+Silicone Sealant,Insulator,silicone sealant,False
+Silicone Sponge Sheet,Insulator,silicone sponge sheet,False
+Silicone Tube,Insulator,silicone tube,False
+Silicone Tubing,Insulator,silicone tubing,False
+Silicone-Impregnated Glass Cloth,Insulator,silicone impregnated glass cloth,False
+Silk Fabric,Insulator,silk fabric,False
+Silk Fibroin,Insulator,silk fibroin,False
+Silk Sericin,Insulator,silk sericin,False
+Sillimanite,Insulator,sillimanite,False
+Silver Oxide,Insulator,silver oxide,False
+Slate,Insulator,slate,False
+Smithsonite,Insulator,smithsonite,False
+Soda-Lime Glass,Insulator,soda lime glass,False
+Sodalite,Insulator,sodalite,False
+Sodium Alginate,Insulator,sodium alginate,False
+Sodium Aluminosilicate Ceramic,Insulator,sodium aluminosilicate ceramic,False
+Sodium Bicarbonate,Insulator,sodium bicarbonate,False
+Sodium Bromide,Insulator,sodium bromide,False
+Sodium Bromide Crystal,Insulator,sodium bromide crystal,False
+Sodium Carbonate,Insulator,sodium carbonate,False
+Sodium Carboxymethyl Starch,Insulator,sodium carboxymethyl starch,False
+Sodium Chloride,Insulator,sodium chloride,False
+Sodium Chloride Crystal,Insulator,sodium chloride crystal,False
+Sodium Fluoride,Insulator,sodium fluoride,False
+Sodium Fluoride Crystal,Insulator,sodium fluoride crystal,False
+Sodium Hydroxide,Insulator,sodium hydroxide,False
+Sodium Iodide,Insulator,sodium iodide,False
+Sodium Iodide Crystal,Insulator,sodium iodide crystal,False
+Sodium Nitrate,Insulator,sodium nitrate,False
+Sodium Oxide,Insulator,sodium oxide,False
+Sodium Phosphate,Insulator,sodium phosphate,False
+Sodium Silicate,Insulator,sodium silicate,False
+Sodium Silicate Glass,Insulator,sodium silicate glass,False
+Sodium Sulphate,Insulator,sodium sulphate,False
+Soy Protein Isolate,Insulator,soy protein isolate,False
+Soybean Oil,Insulator,soybean oil,False
+Spessartine,Insulator,spessartine,False
+Spinel,Insulator,spinel,False
+Spodumene,Insulator,spodumene,False
+Starch,Insulator,starch,False
+Starch Adhesive,Insulator,starch adhesive,False
+Stearic Acid,Insulator,stearic acid,False
+Steatite Ceramic,Insulator,steatite ceramic,False
+Steatite Insulation Tube,Insulator,steatite insulation tube,False
+Steatite Insulator,Insulator,steatite insulator,False
+Stilbite,Insulator,stilbite,False
+Strontianite,Insulator,strontianite,False
+Strontium Hydroxide,Insulator,strontium hydroxide,False
+Strontium Oxide,Insulator,strontium oxide,False
+Strontium Oxide Powder,Insulator,strontium oxide powder,False
+Strontium Sulphate,Insulator,strontium sulphate,False
+Strontium Titanate,Insulator,strontium titanate,True
+Strontium Titanate Ceramic,Insulator,strontium titanate ceramic,False
+Strontium Zirconate,Insulator,strontium zirconate,False
+Styrene Acrylonitrile,Insulator,styrene acrylonitrile,False
+Styrene Acrylonitrile Resin,Insulator,styrene acrylonitrile resin,False
+Styrene Butadiene Rubber,Insulator,styrene butadiene rubber,False
+Styrene Maleic Anhydride,Insulator,styrene maleic anhydride,False
+Styrene Maleic Anhydride Resin,Insulator,styrene maleic anhydride resin,False
+Styrene-Butadiene-Styrene Rubber,Insulator,styrene butadiene styrene rubber,False
+Styrene-Ethylene-Butylene-Styrene Rubber,Insulator,styrene ethylene butylene styrene rubber,False
+Styrene-Isoprene-Styrene Rubber,Insulator,styrene isoprene styrene rubber,False
+Styrofoam,Insulator,styrofoam,False
+Sucrose,Insulator,sucrose,False
+Sunflower Oil,Insulator,sunflower oil,False
+Sylvite,Insulator,sylvite,False
+Synthetic Latex Foam,Insulator,synthetic latex foam,False
+Synthetic Mica,Insulator,synthetic mica,False
+Talc,Insulator,talc,False
+Talc Mineral,Insulator,talc mineral,False
+Tantalum Carbide,Insulator,tantalum carbide,False
+Tantalum Oxide,Insulator,tantalum oxide,False
+Tartaric Acid,Insulator,tartaric acid,False
+Teflon,Insulator,teflon,False
+Teflon Sheet,Insulator,teflon sheet,False
+Tempered Glass,Insulator,tempered glass,False
+Tencel Fabric,Insulator,tencel fabric,False
+Thermoplastic Copolyester Elastomer,Insulator,thermoplastic copolyester elastomer,False
+Thermoplastic Copolyester Sheet,Insulator,thermoplastic copolyester sheet,False
+Thermoplastic Elastomer,Insulator,thermoplastic elastomer,False
+Thermoplastic Fluoroelastomer,Insulator,thermoplastic fluoroelastomer,False
+Thermoplastic Fluoroelastomer Sheet,Insulator,thermoplastic fluoroelastomer sheet,False
+Thermoplastic Olefin,Insulator,thermoplastic olefin,False
+Thermoplastic Polyamide Elastomer,Insulator,thermoplastic polyamide elastomer,False
+Thermoplastic Polyester Elastomer,Insulator,thermoplastic polyester elastomer,False
+Thermoplastic Polyether Block Amide,Insulator,thermoplastic polyether block amide,False
+Thermoplastic Polyether Ester Elastomer,Insulator,thermoplastic polyether ester elastomer,False
+Thermoplastic Polyolefin Elastomer,Insulator,thermoplastic polyolefin elastomer,False
+Thermoplastic Polyurethane,Insulator,thermoplastic polyurethane,False
+Thermoplastic Polyurethane Elastomer,Insulator,thermoplastic polyurethane elastomer,False
+Thermoplastic Silicone Elastomer,Insulator,thermoplastic silicone elastomer,False
+Thermoplastic Silicone Sheet,Insulator,thermoplastic silicone sheet,False
+Thermoplastic Styrenic Elastomer,Insulator,thermoplastic styrenic elastomer,False
+Thermoplastic Vulcanizate,Insulator,thermoplastic vulcanizate,False
+Thorium Dioxide,Insulator,thorium dioxide,False
+Thorium Oxide,Insulator,thorium oxide,False
+Titanium Carbide,Insulator,titanium carbide,False
+Titanium Oxide,Insulator,titanium oxide,False
+Tourmaline,Insulator,tourmaline,False
+Tragacanth Gum,Insulator,tragacanth gum,False
+Transformer Oil,Insulator,transformer oil,False
+Transformer Paper,Insulator,transformer paper,False
+Transformer Pressboard,Insulator,transformer pressboard,False
+Tungsten Carbide Ceramic,Insulator,tungsten carbide ceramic,False
+Unglazed Ceramic,Insulator,unglazed ceramic,False
+Unsaturated Polyester Resin,Insulator,unsaturated polyester resin,False
+Urea Formaldehyde Resin,Insulator,urea formaldehyde resin,False
+Urea Resin Adhesive,Insulator,urea resin adhesive,False
+Uvarovite,Insulator,uvarovite,False
+Vanadium Carbide,Insulator,vanadium carbide,False
+Vanadium Oxide,Insulator,vanadium oxide,False
+Varnished Cambric,Insulator,varnished cambric,False
+Vaterite,Insulator,vaterite,False
+Vegetable Oil,Insulator,vegetable oil,False
+Vermiculite,Insulator,vermiculite,False
+Vermiculite Board,Insulator,vermiculite board,False
+Vermiculite Insulation Board,Insulator,vermiculite insulation board,False
+Vermiculite Mineral,Insulator,vermiculite mineral,False
+Vesuvianite,Insulator,vesuvianite,False
+Vinyl Ester Resin,Insulator,vinyl ester resin,False
+Viscose Fabric,Insulator,viscose fabric,False
+Vitreous Enamel,Insulator,vitreous enamel,False
+Vivianite,Insulator,vivianite,False
+Vulcanised Fibre Sheet,Insulator,vulcanised fibre sheet,False
+Vulcanized Fibre,Insulator,vulcanized fibre,False
+Vulcanized Fibre Sheet,Insulator,vulcanized fibre sheet,False
+Vulcanized Rubber,Insulator,vulcanized rubber,False
+Wavellite,Insulator,wavellite,False
+Whey Protein,Insulator,whey protein,False
+Witherite,Insulator,witherite,False
+Wollastonite,Insulator,wollastonite,False
+Wood,Insulator,wood,False
+Wood Fibre Board,Insulator,wood fibre board,False
+Wood Fibre Composite,Insulator,wood fibre composite,False
+Wood Plastic Composite,Insulator,wood plastic composite,False
+Wood Wool Board,Insulator,wood wool board,False
+Wool Fabric,Insulator,wool fabric,False
+XLPE Cable Insulation,Insulator,xlpe cable insulation,False
+Xanthan Gum,Insulator,xanthan gum,False
+Ytterbium Oxide,Insulator,ytterbium oxide,False
+Yttrium Aluminium Garnet,Insulator,yttrium aluminium garnet,False
+Yttrium Oxide,Insulator,yttrium oxide,False
+Yttrium Oxide Powder,Insulator,yttrium oxide powder,False
+Zeolite,Insulator,zeolite,False
+Zinc Hydroxide,Insulator,zinc hydroxide,False
+Zinnwaldite,Insulator,zinnwaldite,False
+Zircon Brick,Insulator,zircon brick,False
+Zircon Ceramic,Insulator,zircon ceramic,False
+Zirconia Blanket,Insulator,zirconia blanket,False
+Zirconia Castable,Insulator,zirconia castable,False
+Zirconia Ceramic,Insulator,zirconia ceramic,False
+Zirconia Electrical Insulator,Insulator,zirconia electrical insulator,False
+Zirconia Fibre,Insulator,zirconia fibre,False
+Zirconia Insulation Brick,Insulator,zirconia insulation brick,False
+Zirconia Insulation Paper,Insulator,zirconia insulation paper,False
+Zirconia Insulation Tube,Insulator,zirconia insulation tube,False
+Zirconia-Alumina Composite,Insulator,zirconia alumina composite,False
+Zirconium Carbide,Insulator,zirconium carbide,False
+Zirconium Dioxide,Insulator,zirconium dioxide,False
+Zirconium Oxide Powder,Insulator,zirconium oxide powder,False
+Zirconium Silicate,Insulator,zirconium silicate,False
+Zirconium Silicate Ceramic,Insulator,zirconium silicate ceramic,False
+Zirconium Titanate,Insulator,zirconium titanate,False
+Zoisite,Insulator,zoisite,False
+Aluminium Antimonide,Semiconductor,aluminium antimonide,False
+Aluminium Arsenide,Semiconductor,aluminium arsenide,False
+Aluminium Arsenide Antimonide,Semiconductor,aluminium arsenide antimonide,False
+Aluminium Arsenide Gallium Arsenide,Semiconductor,aluminium arsenide gallium arsenide,False
+Aluminium Arsenide Nitride,Semiconductor,aluminium arsenide nitride,False
+Aluminium Gallium Arsenide,Semiconductor,aluminium gallium arsenide,False
+Aluminium Gallium Arsenide Indium Gallium Arsenide,Semiconductor,aluminium gallium arsenide indium gallium arsenide,False
+Aluminium Gallium Arsenide Phosphide,Semiconductor,aluminium gallium arsenide phosphide,False
+Aluminium Gallium Indium Arsenide,Semiconductor,aluminium gallium indium arsenide,False
+Aluminium Gallium Indium Arsenide Phosphide,Semiconductor,aluminium gallium indium arsenide phosphide,False
+Aluminium Gallium Indium Nitride,Semiconductor,aluminium gallium indium nitride,False
+Aluminium Gallium Indium Phosphide,Semiconductor,aluminium gallium indium phosphide,False
+Aluminium Gallium Nitride,Semiconductor,aluminium gallium nitride,False
+Aluminium Gallium Nitride Arsenide,Semiconductor,aluminium gallium nitride arsenide,False
+Aluminium Gallium Nitride Indium Nitride,Semiconductor,aluminium gallium nitride indium nitride,False
+Aluminium Gallium Nitride Phosphide,Semiconductor,aluminium gallium nitride phosphide,False
+Aluminium Gallium Phosphide,Semiconductor,aluminium gallium phosphide,False
+Aluminium Gallium Phosphide Indium Gallium Phosphide,Semiconductor,aluminium gallium phosphide indium gallium phosphide,False
+Aluminium Indium Antimonide,Semiconductor,aluminium indium antimonide,False
+Aluminium Indium Arsenide,Semiconductor,aluminium indium arsenide,False
+Aluminium Indium Nitride,Semiconductor,aluminium indium nitride,False
+Aluminium Indium Phosphide,Semiconductor,aluminium indium phosphide,False
+Aluminium Indium Phosphide Gallium Indium Phosphide,Semiconductor,aluminium indium phosphide gallium indium phosphide,False
+Aluminium Nitride,Semiconductor,aluminium nitride,False
+Aluminium Phosphide,Semiconductor,aluminium phosphide,False
+Aluminium Phosphide Antimonide,Semiconductor,aluminium phosphide antimonide,False
+Aluminium Phosphide Gallium Phosphide,Semiconductor,aluminium phosphide gallium phosphide,False
+Aluminium Phosphide Nitride,Semiconductor,aluminium phosphide nitride,False
+Aluminium Zinc Oxide,Semiconductor,aluminium zinc oxide,False
+Antimony Arsenide,Semiconductor,antimony arsenide,False
+Antimony Nitride,Semiconductor,antimony nitride,False
+Antimony Oxide,Semiconductor,antimony oxide,True
+Antimony Phosphide,Semiconductor,antimony phosphide,False
+Antimony Selenide,Semiconductor,antimony selenide,False
+Antimony Sulphide,Semiconductor,antimony sulphide,False
+Antimony Telluride,Semiconductor,antimony telluride,False
+Antimony(III) Oxide,Semiconductor,antimony iii oxide,False
+Arsenic Nitride,Semiconductor,arsenic nitride,False
+Arsenic Oxide,Semiconductor,arsenic oxide,False
+Arsenic Phosphide,Semiconductor,arsenic phosphide,False
+Arsenic Selenide,Semiconductor,arsenic selenide,False
+Arsenic Sulphide,Semiconductor,arsenic sulphide,False
+Arsenic Telluride,Semiconductor,arsenic telluride,False
+Barium Silicide,Semiconductor,barium silicide,False
+Bismuth Antimonide,Semiconductor,bismuth antimonide,False
+Bismuth Antimony Telluride,Semiconductor,bismuth antimony telluride,False
+Bismuth Arsenide,Semiconductor,bismuth arsenide,False
+Bismuth Ferrite,Semiconductor,bismuth ferrite,False
+Bismuth Nitride,Semiconductor,bismuth nitride,False
+Bismuth Oxide,Semiconductor,bismuth oxide,True
+Bismuth Oxychloride,Semiconductor,bismuth oxychloride,False
+Bismuth Oxyiodide,Semiconductor,bismuth oxyiodide,False
+Bismuth Oxyselenide,Semiconductor,bismuth oxyselenide,False
+Bismuth Oxysulphide,Semiconductor,bismuth oxysulphide,False
+Bismuth Phosphide,Semiconductor,bismuth phosphide,False
+Bismuth Selenide,Semiconductor,bismuth selenide,False
+Bismuth Selenosulphide,Semiconductor,bismuth selenosulphide,False
+Bismuth Sulphide,Semiconductor,bismuth sulphide,False
+Bismuth Telluride,Semiconductor,bismuth telluride,False
+Bismuth Tellurosulphide,Semiconductor,bismuth tellurosulphide,False
+Bismuth(III) Oxide,Semiconductor,bismuth iii oxide,False
+Black Phosphorus,Semiconductor,black phosphorus,False
+Blue Phosphorus,Semiconductor,blue phosphorus,False
+Boron,Semiconductor,boron,True
+Boron Arsenide,Semiconductor,boron arsenide,False
+Boron Carbide,Semiconductor,boron carbide,False
+Boron Nitride,Semiconductor,boron nitride,False
+Boron Phosphide,Semiconductor,boron phosphide,False
+Cadmium Manganese Telluride,Semiconductor,cadmium manganese telluride,False
+Cadmium Oxide,Semiconductor,cadmium oxide,False
+Cadmium Phosphide,Semiconductor,cadmium phosphide,False
+Cadmium Selenide,Semiconductor,cadmium selenide,False
+Cadmium Sulfide,Semiconductor,cadmium sulfide,False
+Cadmium Sulphide,Semiconductor,cadmium sulphide,False
+Cadmium Telluride,Semiconductor,cadmium telluride,False
+Cadmium Zinc Telluride,Semiconductor,cadmium zinc telluride,False
+Calcium Silicide,Semiconductor,calcium silicide,False
+Calcium Stannide,Semiconductor,calcium stannide,False
+Chromium Oxide,Semiconductor,chromium oxide,True
+Chromium Sulphide,Semiconductor,chromium sulphide,False
+Chromium Telluride,Semiconductor,chromium telluride,False
+Chromium Trioxide,Semiconductor,chromium trioxide,False
+Chromium(III) Oxide,Semiconductor,chromium iii oxide,False
+Cobalt Disulphide,Semiconductor,cobalt disulphide,False
+Cobalt Oxide,Semiconductor,cobalt oxide,True
+Cobalt Sulfide,Semiconductor,cobalt sulfide,False
+Cobalt Sulphide,Semiconductor,cobalt sulphide,False
+Cobalt Telluride,Semiconductor,cobalt telluride,False
+Cobalt(II) Oxide,Semiconductor,cobalt ii oxide,False
+Copper Aluminium Oxide,Semiconductor,copper aluminium oxide,False
+Copper Antimony Sulphide,Semiconductor,copper antimony sulphide,False
+Copper Bismuth Sulphide,Semiconductor,copper bismuth sulphide,False
+Copper Gallium Sulphide,Semiconductor,copper gallium sulphide,False
+Copper Indium Gallium Selenide,Semiconductor,copper indium gallium selenide,False
+Copper Indium Selenide,Semiconductor,copper indium selenide,False
+Copper Indium Sulphide,Semiconductor,copper indium sulphide,False
+Copper Oxide,Semiconductor,copper oxide,True
+Copper Selenide,Semiconductor,copper selenide,False
+Copper Sulfide,Semiconductor,copper sulfide,False
+Copper Sulphide,Semiconductor,copper sulphide,False
+Copper Telluride,Semiconductor,copper telluride,False
+Copper Thiocyanate,Semiconductor,copper thiocyanate,False
+Copper Tin Sulphide,Semiconductor,copper tin sulphide,False
+Copper Zinc Oxide,Semiconductor,copper zinc oxide,False
+Copper Zinc Tin Selenide,Semiconductor,copper zinc tin selenide,False
+Copper Zinc Tin Sulfide,Semiconductor,copper zinc tin sulfide,False
+Copper Zinc Tin Sulphide,Semiconductor,copper zinc tin sulphide,False
+Copper(I) Iodide,Semiconductor,copper i iodide,False
+Copper(I) Oxide,Semiconductor,copper i oxide,False
+Copper(I) Thiocyanate,Semiconductor,copper i thiocyanate,False
+Copper(II) Oxide,Semiconductor,copper ii oxide,False
+Fluorine Tin Oxide,Semiconductor,fluorine tin oxide,False
+Gallium Antimonide,Semiconductor,gallium antimonide,False
+Gallium Antimonide Indium Antimonide,Semiconductor,gallium antimonide indium antimonide,False
+Gallium Antimony,Semiconductor,gallium antimony,False
+Gallium Arsenide,Semiconductor,gallium arsenide,False
+Gallium Arsenide Aluminium Arsenide,Semiconductor,gallium arsenide aluminium arsenide,False
+Gallium Arsenide Antimonide,Semiconductor,gallium arsenide antimonide,False
+Gallium Arsenide Gallium Phosphide,Semiconductor,gallium arsenide gallium phosphide,False
+Gallium Arsenide Indium Arsenide,Semiconductor,gallium arsenide indium arsenide,False
+Gallium Arsenide Indium Gallium Arsenide,Semiconductor,gallium arsenide indium gallium arsenide,False
+Gallium Arsenide Indium Phosphide,Semiconductor,gallium arsenide indium phosphide,False
+Gallium Arsenide Nitride,Semiconductor,gallium arsenide nitride,False
+Gallium Arsenide Phosphide,Semiconductor,gallium arsenide phosphide,False
+Gallium Indium Antimonide,Semiconductor,gallium indium antimonide,False
+Gallium Indium Arsenide,Semiconductor,gallium indium arsenide,False
+Gallium Indium Arsenide Antimonide,Semiconductor,gallium indium arsenide antimonide,False
+Gallium Indium Nitride,Semiconductor,gallium indium nitride,False
+Gallium Indium Nitride Phosphide,Semiconductor,gallium indium nitride phosphide,False
+Gallium Indium Phosphide,Semiconductor,gallium indium phosphide,False
+Gallium Indium Phosphide Antimonide,Semiconductor,gallium indium phosphide antimonide,False
+Gallium Nitride,Semiconductor,gallium nitride,False
+Gallium Nitride Aluminium Gallium Nitride,Semiconductor,gallium nitride aluminium gallium nitride,False
+Gallium Nitride Aluminium Nitride,Semiconductor,gallium nitride aluminium nitride,False
+Gallium Nitride Antimonide,Semiconductor,gallium nitride antimonide,False
+Gallium Nitride Indium Gallium Nitride,Semiconductor,gallium nitride indium gallium nitride,False
+Gallium Nitride Indium Nitride,Semiconductor,gallium nitride indium nitride,False
+Gallium Nitride Silicon Carbide,Semiconductor,gallium nitride silicon carbide,False
+Gallium Oxide,Semiconductor,gallium oxide,True
+Gallium Phosphide,Semiconductor,gallium phosphide,False
+Gallium Phosphide Aluminium Gallium Phosphide,Semiconductor,gallium phosphide aluminium gallium phosphide,False
+Gallium Phosphide Aluminium Phosphide,Semiconductor,gallium phosphide aluminium phosphide,False
+Gallium Phosphide Antimonide,Semiconductor,gallium phosphide antimonide,False
+Gallium Phosphide Nitride,Semiconductor,gallium phosphide nitride,False
+Gallium Selenide,Semiconductor,gallium selenide,False
+Gallium Sulphide,Semiconductor,gallium sulphide,False
+Gallium Telluride,Semiconductor,gallium telluride,False
+Gallium Zinc Oxide,Semiconductor,gallium zinc oxide,False
+Gallium(III) Oxide,Semiconductor,gallium iii oxide,False
+Germanium,Semiconductor,germanium,True
+Germanium Antimonide,Semiconductor,germanium antimonide,False
+Germanium Antimony Telluride,Semiconductor,germanium antimony telluride,False
+Germanium Arsenide,Semiconductor,germanium arsenide,False
+Germanium Nitride,Semiconductor,germanium nitride,False
+Germanium Oxide,Semiconductor,germanium oxide,False
+Germanium Phosphide,Semiconductor,germanium phosphide,False
+Germanium Selenide,Semiconductor,germanium selenide,False
+Germanium Silicon Alloy,Semiconductor,germanium silicon alloy,False
+Germanium Silicon Tin,Semiconductor,germanium silicon tin,False
+Germanium Sulphide,Semiconductor,germanium sulphide,False
+Germanium Sulphide Glass,Semiconductor,germanium sulphide glass,False
+Germanium Telluride,Semiconductor,germanium telluride,False
+Germanium Tin,Semiconductor,germanium tin,False
+Germanium Tin Alloy,Semiconductor,germanium tin alloy,False
+Germanium Tin Telluride,Semiconductor,germanium tin telluride,False
+Hafnium Diselenide,Semiconductor,hafnium diselenide,False
+Hafnium Disulfide,Semiconductor,hafnium disulfide,False
+Hafnium Disulphide,Semiconductor,hafnium disulphide,False
+Indium Antimonide,Semiconductor,indium antimonide,False
+Indium Antimonide Gallium Antimonide,Semiconductor,indium antimonide gallium antimonide,False
+Indium Arsenide,Semiconductor,indium arsenide,False
+Indium Arsenide Antimonide,Semiconductor,indium arsenide antimonide,False
+Indium Arsenide Gallium Antimonide,Semiconductor,indium arsenide gallium antimonide,False
+Indium Arsenide Gallium Arsenide,Semiconductor,indium arsenide gallium arsenide,False
+Indium Arsenide Nitride,Semiconductor,indium arsenide nitride,False
+Indium Arsenide Phosphide,Semiconductor,indium arsenide phosphide,False
+Indium Gallium Arsenide,Semiconductor,indium gallium arsenide,False
+Indium Gallium Arsenide Antimonide,Semiconductor,indium gallium arsenide antimonide,False
+Indium Gallium Arsenide Phosphide,Semiconductor,indium gallium arsenide phosphide,False
+Indium Gallium Nitride,Semiconductor,indium gallium nitride,False
+Indium Gallium Phosphide,Semiconductor,indium gallium phosphide,False
+Indium Gallium Phosphide Antimonide,Semiconductor,indium gallium phosphide antimonide,False
+Indium Nitride,Semiconductor,indium nitride,False
+Indium Oxide,Semiconductor,indium oxide,True
+Indium Phosphide,Semiconductor,indium phosphide,False
+Indium Phosphide Aluminium Phosphide,Semiconductor,indium phosphide aluminium phosphide,False
+Indium Phosphide Antimonide,Semiconductor,indium phosphide antimonide,False
+Indium Phosphide Gallium Phosphide,Semiconductor,indium phosphide gallium phosphide,False
+Indium Phosphide Indium Gallium Arsenide,Semiconductor,indium phosphide indium gallium arsenide,False
+Indium Phosphide Nitride,Semiconductor,indium phosphide nitride,False
+Indium Selenide,Semiconductor,indium selenide,False
+Indium Sulphide,Semiconductor,indium sulphide,False
+Indium Telluride,Semiconductor,indium telluride,False
+Indium Tin Oxide,Semiconductor,indium tin oxide,False
+Indium(III) Oxide,Semiconductor,indium iii oxide,False
+Iridium Dioxide,Semiconductor,iridium dioxide,False
+Iron Disulfide,Semiconductor,iron disulfide,False
+Iron Disulphide,Semiconductor,iron disulphide,False
+Iron Oxide,Semiconductor,iron oxide,True
+Iron Pyrite,Semiconductor,iron pyrite,False
+Iron Selenide,Semiconductor,iron selenide,False
+Iron Sulphide,Semiconductor,iron sulphide,False
+Iron Telluride,Semiconductor,iron telluride,False
+Iron(III) Oxide,Semiconductor,iron iii oxide,False
+Lead Oxide,Semiconductor,lead oxide,True
+Lead Selenide,Semiconductor,lead selenide,False
+Lead Sulfide,Semiconductor,lead sulfide,False
+Lead Sulphide,Semiconductor,lead sulphide,False
+Lead Telluride,Semiconductor,lead telluride,False
+Lead Tin Selenide,Semiconductor,lead tin selenide,False
+Lead Tin Telluride,Semiconductor,lead tin telluride,False
+Magnesium Silicide,Semiconductor,magnesium silicide,False
+Magnesium Stannide,Semiconductor,magnesium stannide,False
+Magnesium Tinide,Semiconductor,magnesium tinide,False
+Manganese Disulphide,Semiconductor,manganese disulphide,False
+Manganese Oxide,Semiconductor,manganese oxide,True
+Manganese Sulfide,Semiconductor,manganese sulfide,False
+Manganese Sulphide,Semiconductor,manganese sulphide,False
+Manganese Telluride,Semiconductor,manganese telluride,False
+Manganese(II) Oxide,Semiconductor,manganese ii oxide,False
+Mercury Cadmium Telluride,Semiconductor,mercury cadmium telluride,False
+Mercury Selenide,Semiconductor,mercury selenide,False
+Mercury Sulphide,Semiconductor,mercury sulphide,False
+Mercury Telluride,Semiconductor,mercury telluride,False
+Mercury Zinc Telluride,Semiconductor,mercury zinc telluride,False
+Molybdenum Diselenide,Semiconductor,molybdenum diselenide,False
+Molybdenum Disulfide,Semiconductor,molybdenum disulfide,False
+Molybdenum Disulphide,Semiconductor,molybdenum disulphide,True
+Molybdenum Oxide,Semiconductor,molybdenum oxide,True
+Molybdenum Trioxide,Semiconductor,molybdenum trioxide,False
+Nickel Disulphide,Semiconductor,nickel disulphide,False
+Nickel Oxide,Semiconductor,nickel oxide,True
+Nickel Sulfide,Semiconductor,nickel sulfide,False
+Nickel Sulphide,Semiconductor,nickel sulphide,False
+Nickel Telluride,Semiconductor,nickel telluride,False
+Nickel(II) Oxide,Semiconductor,nickel ii oxide,False
+Niobium Diselenide,Semiconductor,niobium diselenide,False
+Niobium Disulfide,Semiconductor,niobium disulfide,False
+Niobium Disulphide,Semiconductor,niobium disulphide,False
+Red Phosphorus,Semiconductor,red phosphorus,False
+Rhenium Diselenide,Semiconductor,rhenium diselenide,False
+Rhenium Disulphide,Semiconductor,rhenium disulphide,False
+Ruthenium Dioxide,Semiconductor,ruthenium dioxide,False
+Selenium,Semiconductor,selenium,True
+Selenium Arsenide,Semiconductor,selenium arsenide,False
+Selenium Dioxide,Semiconductor,selenium dioxide,False
+Selenium Oxide,Semiconductor,selenium oxide,False
+Selenium Sulphide,Semiconductor,selenium sulphide,False
+Selenium Telluride,Semiconductor,selenium telluride,False
+Silicon,Semiconductor,silicon,True
+Silicon Carbide,Semiconductor,silicon carbide,False
+Silicon Carbide 15R,Semiconductor,silicon carbide 15r,False
+Silicon Carbide 15R-SiC,Semiconductor,silicon carbide 15r sic,False
+Silicon Carbide 21R,Semiconductor,silicon carbide 21r,False
+Silicon Carbide 21R-SiC,Semiconductor,silicon carbide 21r sic,False
+Silicon Carbide 27R,Semiconductor,silicon carbide 27r,False
+Silicon Carbide 27R-SiC,Semiconductor,silicon carbide 27r sic,False
+Silicon Carbide 2H,Semiconductor,silicon carbide 2h,False
+Silicon Carbide 2H-SiC,Semiconductor,silicon carbide 2h sic,False
+Silicon Carbide 33R,Semiconductor,silicon carbide 33r,False
+Silicon Carbide 33R-SiC,Semiconductor,silicon carbide 33r sic,False
+Silicon Carbide 3C,Semiconductor,silicon carbide 3c,False
+Silicon Carbide 3C-SiC,Semiconductor,silicon carbide 3c sic,False
+Silicon Carbide 4H,Semiconductor,silicon carbide 4h,False
+Silicon Carbide 4H-SiC,Semiconductor,silicon carbide 4h sic,False
+Silicon Carbide 6H,Semiconductor,silicon carbide 6h,False
+Silicon Carbide 6H-SiC,Semiconductor,silicon carbide 6h sic,False
+Silicon Carbide 8H,Semiconductor,silicon carbide 8h,False
+Silicon Carbide 8H-SiC,Semiconductor,silicon carbide 8h sic,False
+Silicon Carbide Gallium Nitride,Semiconductor,silicon carbide gallium nitride,False
+Silicon Germanium,Semiconductor,silicon germanium,False
+Silicon Germanium Alloy,Semiconductor,silicon germanium alloy,False
+Silicon Germanium Aluminium,Semiconductor,silicon germanium aluminium,False
+Silicon Germanium Antimony,Semiconductor,silicon germanium antimony,False
+Silicon Germanium Arsenic,Semiconductor,silicon germanium arsenic,False
+Silicon Germanium Boron,Semiconductor,silicon germanium boron,False
+Silicon Germanium Carbon,Semiconductor,silicon germanium carbon,False
+Silicon Germanium Carbon Nitride,Semiconductor,silicon germanium carbon nitride,False
+Silicon Germanium Gallium,Semiconductor,silicon germanium gallium,False
+Silicon Germanium Indium,Semiconductor,silicon germanium indium,False
+Silicon Germanium Nitrogen,Semiconductor,silicon germanium nitrogen,False
+Silicon Germanium Phosphorus,Semiconductor,silicon germanium phosphorus,False
+Silicon Germanium Tin,Semiconductor,silicon germanium tin,False
+Silicon Nitride,Semiconductor,silicon nitride,False
+Silicon Oxide,Semiconductor,silicon oxide,False
+Silicon Tin,Semiconductor,silicon tin,False
+Silver Gallium Selenide,Semiconductor,silver gallium selenide,False
+Silver Indium Selenide,Semiconductor,silver indium selenide,False
+Silver Iodide,Semiconductor,silver iodide,False
+Silver Selenide,Semiconductor,silver selenide,False
+Silver Sulfide,Semiconductor,silver sulfide,False
+Silver Sulphide,Semiconductor,silver sulphide,False
+Silver Telluride,Semiconductor,silver telluride,False
+Strontium Silicide,Semiconductor,strontium silicide,False
+Tantalum Diselenide,Semiconductor,tantalum diselenide,False
+Tantalum Disulfide,Semiconductor,tantalum disulfide,False
+Tantalum Disulphide,Semiconductor,tantalum disulphide,False
+Tellurium,Semiconductor,tellurium,True
+Tellurium Arsenide,Semiconductor,tellurium arsenide,False
+Tellurium Dioxide,Semiconductor,tellurium dioxide,False
+Tellurium Nitride,Semiconductor,tellurium nitride,False
+Tellurium Oxide,Semiconductor,tellurium oxide,False
+Tellurium Selenide,Semiconductor,tellurium selenide,False
+Tellurium Sulphide,Semiconductor,tellurium sulphide,False
+Tin Dioxide,Semiconductor,tin dioxide,False
+Tin Germanium,Semiconductor,tin germanium,False
+Tin Germanium Telluride,Semiconductor,tin germanium telluride,False
+Tin Oxide,Semiconductor,tin oxide,True
+Tin Selenide,Semiconductor,tin selenide,False
+Tin Sulphide,Semiconductor,tin sulphide,False
+Tin Telluride,Semiconductor,tin telluride,False
+Tin(IV) Oxide,Semiconductor,tin iv oxide,False
+Titanium Dioxide,Semiconductor,titanium dioxide,False
+Titanium Diselenide,Semiconductor,titanium diselenide,False
+Titanium Disulphide,Semiconductor,titanium disulphide,False
+Tungsten Diselenide,Semiconductor,tungsten diselenide,False
+Tungsten Disulfide,Semiconductor,tungsten disulfide,False
+Tungsten Disulphide,Semiconductor,tungsten disulphide,True
+Tungsten Oxide,Semiconductor,tungsten oxide,True
+Tungsten Trioxide,Semiconductor,tungsten trioxide,False
+Vanadium Dioxide,Semiconductor,vanadium dioxide,False
+Vanadium Diselenide,Semiconductor,vanadium diselenide,False
+Vanadium Disulphide,Semiconductor,vanadium disulphide,False
+Vanadium Pentoxide,Semiconductor,vanadium pentoxide,False
+Vanadium Trioxide,Semiconductor,vanadium trioxide,False
+Zinc Aluminium Oxide,Semiconductor,zinc aluminium oxide,False
+Zinc Aluminium Sulphide,Semiconductor,zinc aluminium sulphide,False
+Zinc Antimonide,Semiconductor,zinc antimonide,False
+Zinc Antimony Sulphide,Semiconductor,zinc antimony sulphide,False
+Zinc Arsenic Sulphide,Semiconductor,zinc arsenic sulphide,False
+Zinc Arsenide,Semiconductor,zinc arsenide,False
+Zinc Bismuth Sulphide,Semiconductor,zinc bismuth sulphide,False
+Zinc Cadmium Aluminium,Semiconductor,zinc cadmium aluminium,False
+Zinc Cadmium Aluminium Selenide,Semiconductor,zinc cadmium aluminium selenide,False
+Zinc Cadmium Aluminium Sulphide,Semiconductor,zinc cadmium aluminium sulphide,False
+Zinc Cadmium Aluminium Telluride,Semiconductor,zinc cadmium aluminium telluride,False
+Zinc Cadmium Antimony,Semiconductor,zinc cadmium antimony,False
+Zinc Cadmium Antimony Selenide,Semiconductor,zinc cadmium antimony selenide,False
+Zinc Cadmium Antimony Sulphide,Semiconductor,zinc cadmium antimony sulphide,False
+Zinc Cadmium Antimony Telluride,Semiconductor,zinc cadmium antimony telluride,False
+Zinc Cadmium Arsenic Selenide,Semiconductor,zinc cadmium arsenic selenide,False
+Zinc Cadmium Arsenic Sulphide,Semiconductor,zinc cadmium arsenic sulphide,False
+Zinc Cadmium Arsenic Telluride,Semiconductor,zinc cadmium arsenic telluride,False
+Zinc Cadmium Bismuth,Semiconductor,zinc cadmium bismuth,False
+Zinc Cadmium Bismuth Selenide,Semiconductor,zinc cadmium bismuth selenide,False
+Zinc Cadmium Bismuth Sulphide,Semiconductor,zinc cadmium bismuth sulphide,False
+Zinc Cadmium Bismuth Telluride,Semiconductor,zinc cadmium bismuth telluride,False
+Zinc Cadmium Cobalt,Semiconductor,zinc cadmium cobalt,False
+Zinc Cadmium Cobalt Selenide,Semiconductor,zinc cadmium cobalt selenide,False
+Zinc Cadmium Cobalt Sulphide,Semiconductor,zinc cadmium cobalt sulphide,False
+Zinc Cadmium Cobalt Telluride,Semiconductor,zinc cadmium cobalt telluride,False
+Zinc Cadmium Copper,Semiconductor,zinc cadmium copper,False
+Zinc Cadmium Copper Selenide,Semiconductor,zinc cadmium copper selenide,False
+Zinc Cadmium Copper Sulphide,Semiconductor,zinc cadmium copper sulphide,False
+Zinc Cadmium Copper Telluride,Semiconductor,zinc cadmium copper telluride,False
+Zinc Cadmium Gallium,Semiconductor,zinc cadmium gallium,False
+Zinc Cadmium Gallium Selenide,Semiconductor,zinc cadmium gallium selenide,False
+Zinc Cadmium Gallium Sulphide,Semiconductor,zinc cadmium gallium sulphide,False
+Zinc Cadmium Gallium Telluride,Semiconductor,zinc cadmium gallium telluride,False
+Zinc Cadmium Indium,Semiconductor,zinc cadmium indium,False
+Zinc Cadmium Indium Selenide,Semiconductor,zinc cadmium indium selenide,False
+Zinc Cadmium Indium Sulphide,Semiconductor,zinc cadmium indium sulphide,False
+Zinc Cadmium Indium Telluride,Semiconductor,zinc cadmium indium telluride,False
+Zinc Cadmium Iron,Semiconductor,zinc cadmium iron,False
+Zinc Cadmium Iron Selenide,Semiconductor,zinc cadmium iron selenide,False
+Zinc Cadmium Iron Sulphide,Semiconductor,zinc cadmium iron sulphide,False
+Zinc Cadmium Iron Telluride,Semiconductor,zinc cadmium iron telluride,False
+Zinc Cadmium Magnesium Sulphide,Semiconductor,zinc cadmium magnesium sulphide,False
+Zinc Cadmium Manganese,Semiconductor,zinc cadmium manganese,False
+Zinc Cadmium Manganese Selenide,Semiconductor,zinc cadmium manganese selenide,False
+Zinc Cadmium Manganese Sulphide,Semiconductor,zinc cadmium manganese sulphide,False
+Zinc Cadmium Manganese Telluride,Semiconductor,zinc cadmium manganese telluride,False
+Zinc Cadmium Nickel,Semiconductor,zinc cadmium nickel,False
+Zinc Cadmium Nickel Selenide,Semiconductor,zinc cadmium nickel selenide,False
+Zinc Cadmium Nickel Sulphide,Semiconductor,zinc cadmium nickel sulphide,False
+Zinc Cadmium Nickel Telluride,Semiconductor,zinc cadmium nickel telluride,False
+Zinc Cadmium Selenide,Semiconductor,zinc cadmium selenide,False
+Zinc Cadmium Selenium,Semiconductor,zinc cadmium selenium,False
+Zinc Cadmium Selenium Sulphide,Semiconductor,zinc cadmium selenium sulphide,False
+Zinc Cadmium Selenium Telluride,Semiconductor,zinc cadmium selenium telluride,False
+Zinc Cadmium Selenium Tellurium,Semiconductor,zinc cadmium selenium tellurium,False
+Zinc Cadmium Sulphide,Semiconductor,zinc cadmium sulphide,False
+Zinc Cadmium Sulphur,Semiconductor,zinc cadmium sulphur,False
+Zinc Cadmium Sulphur Selenide,Semiconductor,zinc cadmium sulphur selenide,False
+Zinc Cadmium Sulphur Selenium,Semiconductor,zinc cadmium sulphur selenium,False
+Zinc Cadmium Sulphur Telluride,Semiconductor,zinc cadmium sulphur telluride,False
+Zinc Cadmium Sulphur Tellurium,Semiconductor,zinc cadmium sulphur tellurium,False
+Zinc Cadmium Telluride,Semiconductor,zinc cadmium telluride,False
+Zinc Cadmium Tellurium,Semiconductor,zinc cadmium tellurium,False
+Zinc Cadmium Tellurium Sulphide,Semiconductor,zinc cadmium tellurium sulphide,False
+Zinc Cadmium Tin,Semiconductor,zinc cadmium tin,False
+Zinc Cadmium Tin Selenide,Semiconductor,zinc cadmium tin selenide,False
+Zinc Cadmium Tin Sulphide,Semiconductor,zinc cadmium tin sulphide,False
+Zinc Cadmium Tin Telluride,Semiconductor,zinc cadmium tin telluride,False
+Zinc Chromium Oxide,Semiconductor,zinc chromium oxide,False
+Zinc Cobalt Oxide,Semiconductor,zinc cobalt oxide,False
+Zinc Cobalt Sulphide,Semiconductor,zinc cobalt sulphide,False
+Zinc Copper Oxide,Semiconductor,zinc copper oxide,False
+Zinc Copper Sulphide,Semiconductor,zinc copper sulphide,False
+Zinc Gallium Oxide,Semiconductor,zinc gallium oxide,False
+Zinc Gallium Sulphide,Semiconductor,zinc gallium sulphide,False
+Zinc Indium Oxide,Semiconductor,zinc indium oxide,False
+Zinc Indium Sulphide,Semiconductor,zinc indium sulphide,False
+Zinc Iron Oxide,Semiconductor,zinc iron oxide,False
+Zinc Iron Sulphide,Semiconductor,zinc iron sulphide,False
+Zinc Magnesium Oxide,Semiconductor,zinc magnesium oxide,False
+Zinc Magnesium Sulphide,Semiconductor,zinc magnesium sulphide,False
+Zinc Manganese Oxide,Semiconductor,zinc manganese oxide,False
+Zinc Manganese Sulphide,Semiconductor,zinc manganese sulphide,False
+Zinc Molybdenum Oxide,Semiconductor,zinc molybdenum oxide,False
+Zinc Nickel Oxide,Semiconductor,zinc nickel oxide,False
+Zinc Nickel Sulphide,Semiconductor,zinc nickel sulphide,False
+Zinc Nitride,Semiconductor,zinc nitride,False
+Zinc Oxide,Semiconductor,zinc oxide,True
+Zinc Phosphide,Semiconductor,zinc phosphide,False
+Zinc Selenide,Semiconductor,zinc selenide,False
+Zinc Selenium Sulphide,Semiconductor,zinc selenium sulphide,False
+Zinc Selenium Telluride,Semiconductor,zinc selenium telluride,False
+Zinc Stannate,Semiconductor,zinc stannate,False
+Zinc Sulfide,Semiconductor,zinc sulfide,False
+Zinc Sulphide,Semiconductor,zinc sulphide,False
+Zinc Sulphur Selenide,Semiconductor,zinc sulphur selenide,False
+Zinc Sulphur Telluride,Semiconductor,zinc sulphur telluride,False
+Zinc Telluride,Semiconductor,zinc telluride,False
+Zinc Tellurium Sulphide,Semiconductor,zinc tellurium sulphide,False
+Zinc Tin Oxide,Semiconductor,zinc tin oxide,False
+Zinc Tin Sulphide,Semiconductor,zinc tin sulphide,False
+Zinc Tungsten Oxide,Semiconductor,zinc tungsten oxide,False
+Zinc Vanadium Oxide,Semiconductor,zinc vanadium oxide,False
+Zirconium Diselenide,Semiconductor,zirconium diselenide,False
+Zirconium Disulfide,Semiconductor,zirconium disulfide,False
+Zirconium Disulphide,Semiconductor,zirconium disulphide,False
+Zirconium Oxide,Semiconductor,zirconium oxide,False

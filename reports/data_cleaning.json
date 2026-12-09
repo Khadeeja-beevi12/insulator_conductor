@@ -1,0 +1,14 @@
+{
+  "rows_in_file": 1865,
+  "material_entries_raw": 5595,
+  "after_removing_duplicates": 2773,
+  "materials_listed_in_two_categories": 26,
+  "resolved_by_rule": 26,
+  "dropped_unresolved": [],
+  "final_unique_materials": 2747,
+  "per_category": {
+    "Insulator": 1401,
+    "Conductor": 913,
+    "Semiconductor": 433
+  }
+}

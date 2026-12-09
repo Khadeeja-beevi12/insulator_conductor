@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Knowly Materials Explorer</title>
+<style>
+:root{--bg:#0b1220;--card:#14203a;--line:#2a3b5f;--tx:#e8eefc;--mut:#9fb0d0;--ac:#f59e0b;--ins:#10b981;--con:#3b82f6;--sem:#8b5cf6}
+@media(prefers-color-scheme:light){:root{--bg:#f2f6ff;--card:#fff;--line:#d3ddf2;--tx:#10203d;--mut:#51648a}}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--tx);line-height:1.5}
+header{text-align:center;padding:28px 16px 8px}h1{margin:0;font-size:clamp(26px,5vw,40px);color:var(--ac)}header p{margin:6px 0 0;color:var(--mut)}
+nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:16px;position:sticky;top:0;background:var(--bg);z-index:5}
+nav a{padding:10px 18px;border-radius:999px;border:1px solid var(--line);color:var(--tx);text-decoration:none;font-weight:600;background:var(--card)}
+nav a.on{background:var(--ac);color:#111;border-color:var(--ac)}
+main{max-width:980px;margin:0 auto;padding:0 16px 60px}section{display:none}section.on{display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.card h3{margin:0 0 4px;font-size:22px}.tag{color:var(--mut);margin:0 0 10px}
+.card dl{margin:10px 0;font-size:14px}.card dt{font-weight:700;margin-top:8px}.card dd{margin:0;color:var(--mut)}
+.chip{display:inline-block;margin:3px 4px 3px 0;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--tx);cursor:pointer;font-size:14px}
+.chip:hover{border-color:var(--ac)}.fact{margin-top:12px;padding:10px;border-radius:10px;background:rgba(245,158,11,.12);font-size:14px}
+.row{display:flex;gap:10px;flex-wrap:wrap}input{flex:1;min-width:200px;padding:14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--tx);font-size:17px}
+.btn{padding:13px 22px;border:0;border-radius:12px;background:var(--ac);color:#111;font-weight:800;font-size:16px;cursor:pointer}.btn.ghost{background:transparent;color:var(--tx);border:1px solid var(--line)}
+.res{margin-top:18px;border-left:8px solid var(--line)}.big{font-size:34px;font-weight:900;margin:2px 0}
+.badge{display:inline-block;font-size:12px;padding:3px 10px;border-radius:999px;background:var(--line);color:var(--tx);margin-right:6px}
+.warn{margin-top:10px;padding:10px;border-radius:10px;background:rgba(239,68,68,.15);font-size:14px}
+.bar{display:flex;align-items:center;gap:8px;font-size:13px;margin:4px 0}.bar b{width:110px}.bar i{display:block;height:10px;border-radius:6px;background:var(--ac)}.bar span{flex:1;background:var(--line);border-radius:6px}
+.opts{display:grid;gap:10px;margin:16px 0}.opt{padding:14px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--tx);font-size:17px;text-align:left;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--ac)}.opt.ok{border-color:var(--ins);background:rgba(16,185,129,.2)}.opt.no{border-color:#ef4444;background:rgba(239,68,68,.2)}
+.prog{height:8px;background:var(--line);border-radius:6px;overflow:hidden;margin-bottom:14px}.prog i{display:block;height:100%;background:var(--ac);transition:width .3s}
+.top{display:flex;justify-content:space-between;color:var(--mut);margin-bottom:8px}.fb{padding:12px;border-radius:10px;background:rgba(245,158,11,.12);margin-bottom:12px}
+footer{text-align:center;color:var(--mut);padding:24px;font-size:13px}
+</style></head><body>
+<header><h1>🔬 Knowly Materials Explorer</h1><p>Insulators · Conductors · Semiconductors — XTRA G CLUB AI Science Activity</p></header>
+<nav><a href="#about" data-p="about">1 · About Materials</a><a href="#check" data-p="check">2 · Check a Material</a><a href="#quiz" data-p="quiz">3 · Quiz</a></nav>
+<main>
+<section id="about"><div class="grid" id="cards"></div></section>
+
+<section id="check"><div class="card"><h3>🦸 Knowly Hero: What is this material?</h3>
+<p class="tag">Type any material and I'll tell you whether it is an insulator, conductor or semiconductor.</p>
+<div class="row"><input id="q" placeholder="Try: Copper, Rubber, Silicon…" autocomplete="off" maxlength="80"><button class="btn" id="go">Identify</button></div>
+<div style="margin-top:10px" id="tries"></div></div><div id="out"></div></section>
+
+<section id="quiz"><div class="card" id="qbox"></div></section>
+</main>
+<footer>Powered by Python · FastAPI · scikit-learn &nbsp;|&nbsp; <a style="color:var(--ac)" href="/docs">API docs</a></footer>
+<script>
+const $=s=>document.querySelector(s),COL={Insulator:'var(--ins)',Conductor:'var(--con)',Semiconductor:'var(--sem)'};
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+async function api(p){const r=await fetch('/api'+p);if(!r.ok)throw new Error((await r.json()).detail||'Request failed');return r.json()}
+function say(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.rate=.95;speechSynthesis.speak(u)}catch(e){}}
+function show(p){document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===p));document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.p===p));if(p==='quiz'&&!Q.list.length)startQuiz()}
+function route(){show(['about','check','quiz'].includes(location.hash.slice(1))?location.hash.slice(1):'about')}
+addEventListener('hashchange',route);
+
+/* PAGE 1: about */
+async function loadAbout(){const d=await api('/about');
+$('#cards').innerHTML=Object.entries(d).map(([n,k])=>`<div class="card" style="border-top:6px solid ${COL[n]}"><h3>${k.emoji} ${n}s</h3><p class="tag">${esc(k.tagline)}</p><p>${esc(k.what)}</p>
+<dl><dt>Resistivity</dt><dd>${esc(k.resistivity)}</dd><dt>Energy band gap</dt><dd>${esc(k.band_gap)}</dd><dt>Charge carriers</dt><dd>${esc(k.carriers)}</dd><dt>Temperature</dt><dd>${esc(k.temperature)}</dd><dt>Used in</dt><dd>${k.uses.map(esc).join(' · ')}</dd></dl>
+<div>${k.examples.map(e=>`<button class="chip" data-try="${esc(e)}">${esc(e)}</button>`).join('')}</div><div class="fact">💡 ${esc(k.fun_fact)}</div></div>`).join('');
+$('#tries').innerHTML='Quick tries: '+['Copper','Rubber','Silicon','Gold','Glass','Gallium Arsenide'].map(e=>`<button class="chip" data-try="${e}">${e}</button>`).join('')}
+document.addEventListener('click',e=>{const t=e.target.dataset&&e.target.dataset.try;if(t){$('#q').value=t;location.hash='check';check()}});
+
+/* PAGE 2: check */
+let last='';
+async function check(){const v=$('#q').value.trim();if(!v)return;$('#out').innerHTML='<div class="card res">Thinking…</div>';
+try{const r=await api('/classify?material='+encodeURIComponent(v));last=r.explanation;
+if(r.status==='uncertain'){$('#out').innerHTML=`<div class="card res"><span class="badge">Not sure</span><div class="big">🤔 ${esc(r.material)}</div><p>${esc(r.explanation)}</p></div>`;return}
+const src={dataset:'✅ Verified dataset match',dataset_fuzzy:`✅ Dataset match (you typed “${esc(r.typed||'')}”)`,ai:'🧪 Experimental AI prediction'}[r.source];
+const bars=Object.entries(r.probabilities).map(([c,p])=>`<div class="bar"><b>${c}</b><span><i style="width:${p*100}%;background:${COL[c]}"></i></span>${(p*100).toFixed(0)}%</div>`).join('');
+$('#out').innerHTML=`<div class="card res" style="border-left-color:${COL[r.category]}"><span class="badge">${src}</span>
+<div class="big" style="color:${COL[r.category]}">${r.info.emoji} ${esc(r.category).toUpperCase()}</div><h3 style="margin:0">${esc(r.material)}</h3>
+<p>${esc(r.explanation)}</p><p><b>Used in:</b> ${r.info.uses.map(esc).join(' · ')}</p>${r.source==='ai'?bars:''}
+${r.warning?`<div class="warn">⚠️ ${esc(r.warning)}</div>`:''}<p><button class="btn ghost" onclick="say(last)">🔊 Hear Knowly Hero</button></p></div>`;say(r.explanation)}
+catch(e){$('#out').innerHTML=`<div class="card res"><div class="warn">${esc(e.message)}</div></div>`}}
+$('#go').onclick=check;$('#q').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();check()}});
+
+/* PAGE 3: quiz */
+const Q={list:[],i:0,score:0,done:false};
+async function startQuiz(){Q.list=(await api('/quiz?n=10')).questions;Q.i=0;Q.score=0;draw()}
+function draw(){const box=$('#qbox');
+if(Q.i>=Q.list.length){const p=Q.score/Q.list.length;const msg=p>=.8?'🌟 Science hero!':p>=.5?'👍 Good job, keep learning!':'💪 Keep exploring and try again!';
+box.innerHTML=`<h2 style="text-align:center">Quiz finished!</h2><div class="big" style="text-align:center">${Q.score} / ${Q.list.length}</div><p style="text-align:center">${msg}</p><p style="text-align:center"><button class="btn" id="again">Play again</button></p>`;
+$('#again').onclick=startQuiz;say(`Quiz finished. You scored ${Q.score} out of ${Q.list.length}. ${msg}`);return}
+const q=Q.list[Q.i];Q.done=false;
+box.innerHTML=`<div class="top"><span>🦸‍♀️ Knowly Shero · Question ${Q.i+1} of ${Q.list.length}</span><span>🏆 ${Q.score}</span></div><div class="prog"><i style="width:${Q.i/Q.list.length*100}%"></i></div>
+<h2 style="margin:0">${esc(q.prompt)}</h2><div class="opts">${q.options.map(o=>`<button class="opt" data-a="${esc(o)}">${esc(o)}</button>`).join('')}</div><div id="fb"></div>`;
+box.querySelectorAll('.opt').forEach(b=>b.onclick=()=>answer(b))}
+function answer(b){if(Q.done)return;Q.done=true;const q=Q.list[Q.i],ok=b.dataset.a===q.answer;if(ok)Q.score++;
+document.querySelectorAll('.opt').forEach(o=>{o.disabled=true;if(o.dataset.a===q.answer)o.classList.add('ok');else if(o===b)o.classList.add('no')});
+$('#fb').innerHTML=`<div class="fb"><b>${ok?'🎉 Correct! +1 point':'🌟 Good try!'}</b><br>${esc(q.explanation)}</div><button class="btn" id="nx">${Q.i+1<Q.list.length?'Next question →':'See my score'}</button>`;
+$('#nx').onclick=()=>{Q.i++;draw()};say(ok?'Wow! Excellent answer!':'Good try! '+q.explanation)}
+
+loadAbout();route();
+</script></body></html>
